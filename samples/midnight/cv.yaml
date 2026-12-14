@@ -1,0 +1,78 @@
+# yaml-language-server: $schema=../../schema/cv.schema.json
+cvac: 1
+lang: en
+person:
+  name: Jonas Weidner
+  headline: Cloud Platform Engineer
+  photo: photo.svg
+  address: Munich
+  email: jonas.w@example.com
+  phone: +49 89 99998 012
+  links:
+    - { label: weidner.example.com, url: https://weidner.example.com }
+  profiles: { github: weidner-example, linkedin: weidner-example, mastodon: "@weidner@social.example.com" }
+sections:
+  - type: stats
+    items:
+      - { value: "140", label: clusters in production }
+      - { value: 70%, label: fewer alerts }
+      - { value: "18", label: minutes per new cluster }
+  - type: experience
+    items:
+      - title: Platform Engineer
+        org: Alpstein Cloud
+        start: 2021-10
+        end: present
+        highlights:
+          - Moved a Kubernetes platform of 140 clusters to GitOps with Flux. New clusters are ready in 18 minutes instead of two days.
+          - Wrote an operator in Go that manages certificates and databases automatically.
+          - Cut on-call alerts by 70%.
+      - title: DevOps Engineer
+        org: Isarnetz Systems
+        start: 2018-03
+        end: 2021-09
+        highlights:
+          - Migrated 60 services from virtual machines to Kubernetes without downtime.
+          - Set up monitoring with Prometheus and Grafana for four sites.
+      - title: System Administrator
+        org: Stadtwerke Rosenau
+        start: 2015-08
+        end: 2018-02
+        highlights:
+          - Ran 220 Linux servers, automated with Ansible.
+  - type: education
+    items:
+      - title: Bachelor of Engineering, Computer Science
+        org: Munich University of Applied Sciences
+        start: 2012-10
+        end: 2015-07
+  - type: certificates
+    items:
+      - title: Certified Kubernetes Administrator
+        org: CNCF
+        date: 2022
+      - title: AWS Solutions Architect Professional
+        org: Amazon Web Services
+        date: 2020
+  - type: skills
+    items:
+      - { name: Kubernetes, level: 10 }
+      - { name: Go, level: 8 }
+      - { name: Terraform, level: 9 }
+      - { name: Flux, level: 9 }
+      - { name: AWS, level: 8 }
+      - { name: Linux, level: 10 }
+      - { name: Python, level: 7 }
+      - { name: Prometheus, level: 8 }
+      - { name: Cilium, level: 6 }
+  - type: languages
+    items:
+      - { name: German, level: native }
+      - { name: English, level: C1 }
+      - { name: Italian, level: A2 }
+  - type: interests
+    items:
+      - { name: Climbing, icon: mountain }
+      - { name: Homelab, icon: server }
+      - { name: Synths, icon: audio-lines }
+      - { name: Skiing, icon: snowflake }

@@ -1,0 +1,115 @@
+:root {
+  --body: "Manrope", system-ui, sans-serif;
+  --paper: #fff;
+  --ground: #e6eae9;
+  --fg: #53605d;
+  --strong: #12201c;
+  --muted: #64716d;
+  --line: #dbe3e0;
+  --rule: var(--line);
+  --accent: var(--tint);
+  --el: var(--shape);
+  --h1: 4.6rem;
+  --cw: 0.58;
+}
+html {
+  color-scheme: light;
+  font-weight: 450;
+}
+h1 {
+  font-weight: 250;
+  line-height: 1;
+  letter-spacing: -0.055em;
+}
+.headline {
+  margin-top: 1rem;
+  font-size: 1.15rem;
+  font-weight: 500;
+  color: var(--accent);
+}
+.contact {
+  margin-top: 1.4rem;
+  font-size: 0.86rem;
+  font-weight: 550;
+  color: var(--strong);
+  gap: 0.7rem 1.7rem;
+}
+.contact > div {
+  gap: 0.6rem;
+}
+.contact .icon {
+  font-size: 1.15rem;
+  color: var(--accent);
+}
+.social {
+  font-weight: 550;
+  color: var(--strong);
+}
+.social .logo {
+  color: var(--accent);
+}
+h2 {
+  font-weight: 300;
+  font-size: 1.75rem;
+  line-height: 1.15;
+  letter-spacing: -0.045em;
+  margin-bottom: 1.3rem;
+}
+h2 .icon {
+  display: none;
+}
+.side h2 {
+  font-size: 1.35rem;
+}
+h3 {
+  font-weight: 700;
+  font-size: 1.04rem;
+  letter-spacing: -0.02em;
+  line-height: 1.4;
+}
+.org b {
+  font-weight: 550;
+  color: var(--accent);
+}
+.when {
+  font-size: 0.82rem;
+  color: var(--muted);
+}
+.what > ul:not(.tags),
+.what p + p {
+  margin-top: 0.35rem;
+}
+.what > ul:not(.tags) > li::before {
+  background: var(--accent);
+}
+.bar {
+  height: 5px;
+  border-radius: 9px;
+}
+.bar > span {
+  border-radius: 9px;
+}
+.side .name {
+  font-weight: 600;
+  color: var(--strong);
+}
+.note {
+  font-weight: 500;
+  color: var(--muted);
+}
+ul.icons .icon {
+  color: var(--el);
+  font-size: 1.5rem;
+}
+ul.tags li {
+  border: 0;
+  border-radius: 99px;
+  background: color-mix(in srgb, var(--accent) 12%, transparent);
+  padding: 0.2rem 0.7rem;
+  font-weight: 600;
+}
+.photo {
+  background: var(--side);
+  color: var(--on-side);
+  font-size: 3rem;
+}

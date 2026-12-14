@@ -1,0 +1,68 @@
+.photo {
+  border-radius: calc(2 * var(--u)) !important;
+}
+.photo img {
+  clip-path: none !important;
+  border-radius: 0 !important;
+}
+.photo::before,
+.photo::after {
+  display: none !important;
+}
+.traces path {
+  fill: none;
+  stroke: color-mix(in srgb, var(--shape) 38%, var(--paper));
+  stroke-width: 0.3;
+  stroke-linejoin: round;
+}
+.traces.hot path {
+  stroke: var(--shape);
+  stroke-width: 0.42;
+}
+.vias circle {
+  fill: var(--paper);
+  stroke: color-mix(in srgb, var(--shape) 55%, var(--paper));
+  stroke-width: 0.4;
+}
+.die {
+  fill: color-mix(in srgb, var(--strong) 6%, var(--paper));
+  stroke: color-mix(in srgb, var(--strong) 24%, var(--paper));
+  stroke-width: 0.3;
+}
+.pins rect {
+  fill: var(--shape);
+}
+.mark {
+  fill: color-mix(in srgb, var(--strong) 35%, var(--paper));
+}
+.pad {
+  fill: var(--paper);
+  stroke: var(--shape);
+  stroke-width: 0.4;
+}
+.art .logo-path,
+.art .letters {
+  fill: var(--shape);
+}
+.art .label {
+  color: var(--fg);
+}
+@media (min-width: 60rem), print {
+  .sheet {
+    --ah: 106;
+    --px: 150;
+    --py: 44;
+    --pd: 46;
+    --h1w: calc(76 * var(--u));
+  }
+  .head {
+    max-width: calc(80 * var(--u));
+    padding-top: calc(13 * var(--u)) !important;
+  }
+  .contact,
+  .social {
+    flex-direction: column;
+    gap: 0.45rem;
+    align-items: start;
+  }
+}

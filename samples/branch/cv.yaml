@@ -1,0 +1,77 @@
+# yaml-language-server: $schema=../../schema/cv.schema.json
+cvac: 1
+lang: en
+person:
+  name: Lena Brandt
+  headline: Full-Stack Developer, TypeScript and Go
+  photo: photo.svg
+  address: Hamburg
+  email: lena@example.com
+  phone: +49 40 66969 012
+  links:
+    - { label: lena.example.com, url: https://lena.example.com }
+  profiles: { github: lena-example, linkedin: lena-example, stackoverflow: 0/lena-example }
+  qr: https://lena.example.com
+sections:
+  - type: experience
+    items:
+      - title: Senior Software Engineer
+        org: Fernlicht Mobility
+        start: 2022-04
+        end: present
+        highlights:
+          - Moved the booking system for 12,000 rental bikes from PHP to Go, cutting response time from 900 to 120 ms.
+          - Built a design system in TypeScript that five product teams use today.
+          - Mentored three junior developers through their first year.
+      - title: Frontend Developer
+        org: Kaiwerk Studio
+        start: 2019-08
+        end: 2022-03
+        highlights:
+          - Built online shops in React for eleven clients, two of them with over a million visits a month.
+          - Introduced visual tests and all but ended layout bugs after releases.
+  - type: repositories
+    items:
+      - name: tidekit
+        summary: Tide and weather data for web apps
+        language: TypeScript
+        stars: 2140
+        forks: 96
+        url: https://lena.example.com/tidekit
+      - name: quaymap
+        summary: Fast map server with no dependencies
+        language: Go
+        stars: 612
+        forks: 41
+        url: https://lena.example.com/quaymap
+  - type: education
+    items:
+      - title: Bachelor of Science, Media Computing
+        org: HAW Hamburg
+        start: 2016-09
+        end: 2019-07
+      - title: High School Diploma (Abitur)
+        org: Gymnasium Altona
+        start: 2008
+        end: 2016
+  - type: skills
+    items:
+      - { name: TypeScript, level: 10 }
+      - { name: React, level: 9 }
+      - { name: Go, level: 8 }
+      - { name: PostgreSQL, level: 8 }
+      - { name: CSS, level: 9 }
+      - { name: Docker, level: 7 }
+      - { name: GraphQL, level: 6 }
+      - { name: Git, level: 9 }
+      - { name: Figma, level: 6 }
+  - type: languages
+    items:
+      - { name: German, level: native }
+      - { name: English, level: C1 }
+  - type: interests
+    items:
+      - { name: Sailing, icon: sailboat }
+      - { name: Cycling, icon: bike }
+      - { name: Coffee, icon: coffee }
+      - { name: Reading, icon: book-open }

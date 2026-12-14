@@ -1,0 +1,24 @@
+{
+  "about": "Rounded, friendly, gradient details",
+  "color": "#ff5f8a",
+  "colors": ["#ff5f8a", "#3f8cff", "#12b48b", "#8a5cff"],
+  "paper": "#ffffff",
+  "fonts": [
+    {
+      "family": "Plus Jakarta Sans",
+      "file": "@fontsource-variable/plus-jakarta-sans/files/plus-jakarta-sans-latin-wght-normal.woff2",
+      "weight": "200 800"
+    },
+    {
+      "family": "Plus Jakarta Sans",
+      "file": "@fontsource-variable/plus-jakarta-sans/files/plus-jakarta-sans-latin-ext-wght-normal.woff2",
+      "weight": "200 800",
+      "range": "ext"
+    },
+    {
+      "family": "Mrs Saint Delafield",
+      "file": "@fontsource/mrs-saint-delafield/files/mrs-saint-delafield-latin-400-normal.woff2",
+      "weight": "400"
+    }
+  ]
+}

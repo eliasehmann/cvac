@@ -1,0 +1,111 @@
+/* Friendly sans. Main headings sit on colored tabs that run off the left edge of the page, like the dividers of a binder. */
+:root {
+  --body: "Plus Jakarta Sans", system-ui, sans-serif;
+  --paper: #fff;
+  --ground: #eeeef0;
+  --fg: #474a52;
+  --strong: #15161a;
+  --muted: #6b6e77;
+  --line: #e4e5e9;
+  --rule: #c9cbd1;
+  --accent: var(--tint);
+  --el: var(--shape);
+  --h1: 3rem;
+  --cw: 0.6;
+}
+/* How far the tabs reach left: the side margin of the page. It is set on .sheet, where the page unit --u is. */
+.sheet {
+  --reach: 1.5rem;
+}
+@media (min-width: 60rem) {
+  .sheet {
+    --reach: calc(16 * var(--u));
+  }
+}
+@media print {
+  .sheet {
+    --reach: 16mm;
+  }
+}
+html {
+  color-scheme: light;
+  font-weight: 400;
+}
+h1 {
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.03em;
+}
+.headline {
+  margin-top: 0.7rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--accent);
+}
+.contact,
+.social {
+  margin-top: 1.2rem;
+  font-size: 0.86rem;
+  gap: 0.6rem 1.8rem;
+}
+.social {
+  margin-top: 0.6rem;
+}
+.contact .icon,
+.social .logo {
+  color: var(--accent);
+  font-size: 1.15rem;
+}
+h2 {
+  width: fit-content;
+  gap: 0.5rem;
+  font-weight: 700;
+  font-size: 0.95rem;
+  background: var(--side);
+  color: var(--on-side);
+  padding: 0.35rem 1rem;
+  border-radius: 0 99px 99px 0;
+  margin-bottom: 1.1rem;
+}
+.main h2 {
+  margin-left: calc(-1 * var(--reach));
+  padding-left: var(--reach);
+}
+.side h2 {
+  border-radius: 99px;
+}
+h2 .icon {
+  order: -1;
+  font-size: 1.1rem;
+}
+h3 {
+  font-weight: 700;
+}
+.when {
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: var(--accent);
+}
+.org b {
+  font-weight: 500;
+}
+.what ul,
+.what p {
+  margin-top: 0.3rem;
+}
+.what > ul:not(.tags) > li::before {
+  background: var(--accent);
+}
+ul.tags li {
+  border: 0;
+  border-radius: 99px;
+  background: color-mix(in srgb, var(--side) 12%, var(--paper));
+  color: var(--strong);
+  padding: 0.15rem 0.7rem;
+}
+.photo {
+  background: color-mix(in srgb, var(--side) 15%, var(--paper));
+  color: var(--accent);
+  font-size: 2.6rem;
+  font-weight: 800;
+}

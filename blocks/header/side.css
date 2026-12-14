@@ -1,0 +1,85 @@
+/* A colored column with the photo, beside the name. */
+.sheet {
+  background: linear-gradient(var(--side) 8.5rem, var(--paper) 0);
+}
+.photo {
+  order: -1;
+  width: 11rem;
+  margin: 3rem auto 0;
+  border: 2px solid var(--on-side);
+}
+.head {
+  padding: 2.5rem 1.5rem;
+}
+.main {
+  padding: 0 1.5rem 3rem;
+}
+.side {
+  padding: 3rem 1.5rem;
+  background: var(--side);
+  --fg: var(--on-side);
+  --strong: var(--on-side);
+  --muted: var(--on-side);
+  --accent: var(--on-side);
+  --el: var(--on-side);
+  --bar: var(--on-side);
+  --soft: var(--on-side-soft);
+  --bar-track: var(--on-side-soft);
+  --line: color-mix(in srgb, var(--on-side) 30%, transparent);
+  --paper: var(--side);
+  color: var(--fg);
+}
+.side h2 .icon,
+.side h2::after {
+  display: none !important;
+}
+@media (min-width: 60rem), print {
+  .sheet {
+    --w: calc(62 * var(--u));
+    --h1w: calc(118 * var(--u));
+    --pt: calc(8 * var(--u));
+    grid-template-columns: var(--w) minmax(0, 1fr);
+    grid-template-rows: auto 1fr auto;
+    background: linear-gradient(to right, var(--side) var(--w), var(--paper) var(--w));
+  }
+  .photo {
+    order: 0;
+    grid-area: 1 / 1;
+    align-self: center;
+    width: calc(38 * var(--u));
+    margin: calc(12 * var(--u)) auto calc(6 * var(--u));
+  }
+  .head {
+    grid-area: 1 / 2;
+    align-self: center;
+    padding: calc(13 * var(--u)) calc(15 * var(--u)) calc(6 * var(--u)) calc(14 * var(--u));
+  }
+  .side {
+    grid-area: 2 / 1 / 4 / 2;
+    padding: var(--pt) calc(11 * var(--u));
+    background: none;
+  }
+  .main {
+    grid-area: 2 / 2;
+    padding: var(--pt) calc(15 * var(--u)) 0 calc(14 * var(--u));
+  }
+}
+@media print {
+  .sheet {
+    background: none;
+  }
+  .photo {
+    margin-top: 2mm;
+  }
+  .head {
+    padding-top: 2mm;
+  }
+  .strip {
+    display: block;
+    position: fixed;
+    z-index: -1;
+    inset: -1mm auto -1mm 0;
+    width: 62mm;
+    background: var(--side);
+  }
+}

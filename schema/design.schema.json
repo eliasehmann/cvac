@@ -1,0 +1,196 @@
+{
+  "title": "cvac design.yaml, version 1",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "properties": {
+    "cvac": {
+      "type": "number",
+      "const": 1,
+      "description": "The version of the cvac format"
+    },
+    "theme": {
+      "default": "slate",
+      "description": "The design to start from",
+      "type": "string",
+      "enum": [
+        "slate",
+        "ledger",
+        "grid",
+        "folio",
+        "spine",
+        "tab",
+        "branch",
+        "midnight",
+        "aperture",
+        "plan",
+        "arc",
+        "cosmos",
+        "circuit",
+        "skyline",
+        "dial",
+        "contour"
+      ]
+    },
+    "header": {
+      "type": "string",
+      "enum": [
+        "side",
+        "top",
+        "band",
+        "glow",
+        "portrait",
+        "circle",
+        "sheet",
+        "cosmos",
+        "circuit",
+        "skyline",
+        "dial",
+        "contour",
+        "center",
+        "spine",
+        "grid"
+      ]
+    },
+    "timeline": {
+      "type": "string",
+      "enum": [
+        "divider",
+        "dots",
+        "right",
+        "years",
+        "graph",
+        "ruler",
+        "trace",
+        "leader"
+      ]
+    },
+    "photo": {
+      "description": "The photo shape",
+      "type": "string",
+      "enum": [
+        "circle",
+        "rounded",
+        "square",
+        "heptagon"
+      ]
+    },
+    "style": {
+      "description": "Type and mood",
+      "type": "string",
+      "enum": [
+        "classic",
+        "code",
+        "night",
+        "thin",
+        "draft",
+        "soft",
+        "lunar",
+        "board",
+        "fine",
+        "air",
+        "index",
+        "swiss",
+        "book",
+        "gallery",
+        "binder"
+      ]
+    },
+    "color": {
+      "type": "string",
+      "pattern": "^#[0-9a-fA-F]{6}$"
+    },
+    "dates": {
+      "default": "numeric",
+      "description": "numeric: 05/2022. text: May 2022, in the language of the CV",
+      "type": "string",
+      "enum": [
+        "numeric",
+        "text"
+      ]
+    },
+    "mode": {
+      "default": "auto",
+      "description": "Light or dark website, for the classic style",
+      "type": "string",
+      "enum": [
+        "auto",
+        "light",
+        "dark"
+      ]
+    },
+    "side": {
+      "description": "The ids of the sections in the side column",
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z][a-z0-9]*(-[a-z0-9]+)*$",
+        "description": "A short name that design.yaml can refer to"
+      }
+    },
+    "show": {
+      "default": {},
+      "description": "How to draw a section, such as { skills: radar }",
+      "type": "object",
+      "propertyNames": {
+        "type": "string",
+        "pattern": "^[a-z][a-z0-9]*(-[a-z0-9]+)*$",
+        "description": "A short name that design.yaml can refer to"
+      },
+      "additionalProperties": {
+        "type": "string",
+        "enum": [
+          "entries",
+          "bars",
+          "segments",
+          "dots",
+          "rings",
+          "radar",
+          "orbit",
+          "logos",
+          "cloud",
+          "tags",
+          "scale",
+          "rows",
+          "icons",
+          "cards",
+          "numbers",
+          "donut",
+          "sliders",
+          "text",
+          "quote"
+        ]
+      }
+    },
+    "page": {
+      "default": {
+        "size": "A4"
+      },
+      "type": "object",
+      "properties": {
+        "size": {
+          "default": "A4",
+          "type": "string",
+          "enum": [
+            "A4",
+            "Letter"
+          ]
+        },
+        "fit": {
+          "description": "Tighten the PDF until it fits on this many pages",
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 10
+        }
+      },
+      "additionalProperties": false
+    },
+    "css": {
+      "type": "string",
+      "pattern": "^(?![/\\\\])(?!.*\\.\\.)[^:]+\\.css$"
+    }
+  },
+  "required": [
+    "cvac"
+  ],
+  "additionalProperties": false
+}

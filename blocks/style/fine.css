@@ -1,0 +1,105 @@
+:root {
+  --body: "Jost", system-ui, sans-serif;
+  --paper: #fff;
+  --ground: #e9eaec;
+  --fg: #50545b;
+  --strong: #16181c;
+  --muted: #696e77;
+  --line: #dadde1;
+  --rule: var(--line);
+  --accent: var(--tint);
+  --el: var(--shape);
+  --h1: 4.4rem;
+  --cw: 0.56;
+}
+html {
+  color-scheme: light;
+  font-weight: 400;
+}
+h1 {
+  font-weight: 250;
+  line-height: 1;
+  letter-spacing: -0.02em;
+}
+.headline {
+  margin-top: 1rem;
+  font-size: 1.25rem;
+  font-weight: 350;
+  color: var(--accent);
+}
+.contact {
+  margin-top: 1.5rem;
+  font-size: 0.95rem;
+  color: var(--strong);
+}
+.contact > div {
+  gap: 0.7rem;
+}
+.contact .icon,
+.social .logo {
+  color: var(--accent);
+  font-size: 1.1rem;
+}
+.social {
+  color: var(--strong);
+  font-size: 0.95rem;
+}
+h2 {
+  font-weight: 300;
+  font-size: 1.7rem;
+  line-height: 1.1;
+  letter-spacing: -0.01em;
+  margin-bottom: 1.2rem;
+}
+h2 .icon {
+  display: none;
+}
+.side h2 {
+  font-size: 1.35rem;
+}
+h3 {
+  font-weight: 550;
+  font-size: 1.14rem;
+  line-height: 1.35;
+}
+.org b {
+  font-weight: 400;
+  color: var(--accent);
+}
+.what > ul:not(.tags),
+.what p + p {
+  margin-top: 0.3rem;
+}
+.what > ul:not(.tags) > li::before {
+  background: var(--accent);
+}
+.bar {
+  height: 1px;
+}
+.bar > span {
+  height: 3px;
+  margin-top: -1px;
+}
+.side .name {
+  color: var(--strong);
+}
+.note {
+  font-weight: 400;
+  color: var(--muted);
+  font-size: 0.85em;
+}
+ul.icons .icon {
+  color: var(--strong);
+  font-size: 1.5rem;
+}
+.photo {
+  background: var(--side);
+  color: var(--on-side);
+  font-size: 3rem;
+  font-weight: 250;
+}
+@media print {
+  html {
+    font-size: 8.9pt;
+  }
+}

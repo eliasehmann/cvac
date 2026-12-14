@@ -1,0 +1,50 @@
+/* A Swiss grid: a large name, then every section in two columns, its heading on the left. */
+.sheet {
+  padding: 3rem 1.5rem;
+  gap: 2.75rem;
+}
+.photo {
+  order: -1;
+  width: 8rem;
+}
+@media (min-width: 60rem), print {
+  .sheet {
+    --h1w: calc(140 * var(--u));
+    padding: calc(16 * var(--u));
+    grid-template-columns: minmax(0, 1fr) auto;
+    column-gap: calc(10 * var(--u));
+    align-content: start;
+  }
+  .photo {
+    order: 0;
+    align-self: start;
+    width: calc(30 * var(--u));
+  }
+  .main,
+  .side {
+    grid-column: 1 / -1;
+  }
+  /* Floats, not a nested grid, so sections can still break across pages. */
+  .sec::after {
+    content: "";
+    display: block;
+    clear: both;
+  }
+  .sec > h2 {
+    float: left;
+    width: 25%;
+  }
+  .sec > :not(h2) {
+    margin-left: 29%;
+  }
+}
+@media print {
+  .sheet {
+    padding: 0 16mm;
+    gap: 0 10mm;
+  }
+  .main,
+  .side {
+    margin-top: var(--gs);
+  }
+}

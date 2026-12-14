@@ -1,0 +1,103 @@
+/* Quiet sans for text, monospace for everything that is a number or a label. */
+:root {
+  --body: "Geist", system-ui, sans-serif;
+  --mono: "Geist Mono", ui-monospace, monospace;
+  --paper: #fff;
+  --ground: #ebecee;
+  --fg: #4a4d53;
+  --strong: #131417;
+  --muted: #6c7078;
+  --line: #e2e3e6;
+  --rule: #a9adb5;
+  --accent: var(--tint);
+  --el: var(--shape);
+  --h1: 2.9rem;
+  --cw: 1.2;
+}
+html {
+  color-scheme: light;
+  font-weight: 400;
+}
+.sheet {
+  counter-reset: sec;
+}
+/* The whole name on one line. --cw allows for that, since --len counts only its longest word. */
+.head h1 span {
+  display: inline;
+}
+h1 {
+  font-weight: 600;
+  line-height: 1.05;
+  letter-spacing: -0.03em;
+}
+.headline {
+  margin-top: 0.45rem;
+  font-size: 1.1rem;
+  color: var(--accent);
+}
+.contact,
+.social {
+  margin-top: 1.3rem;
+  font: 0.82rem / 1.5 var(--mono);
+}
+.social {
+  margin-top: 0.6rem;
+}
+.contact .icon,
+.social .logo {
+  color: var(--muted);
+  font-size: 1.05rem;
+}
+h2 {
+  font: 500 0.82rem / 1.2 var(--mono);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--strong);
+  padding-bottom: 0.55rem;
+  border-bottom: 1px solid var(--strong);
+  margin-bottom: 1.1rem;
+}
+h2::before {
+  counter-increment: sec;
+  content: counter(sec, decimal-leading-zero);
+  color: var(--accent);
+  margin-right: 0.9em;
+}
+h2 .icon {
+  display: none;
+}
+h3 {
+  font-weight: 600;
+}
+.when {
+  font: 0.8rem / 1.6 var(--mono);
+}
+.org {
+  color: var(--muted);
+}
+.org b {
+  font-weight: 500;
+  color: var(--fg);
+}
+.what ul,
+.what p {
+  margin-top: 0.3rem;
+}
+.what > ul:not(.tags) > li::before {
+  border-radius: 0;
+  width: 0.4rem;
+  height: 1px;
+  top: 0.8em;
+}
+ul.tags li {
+  font: 0.75rem var(--mono);
+  border-color: var(--line);
+}
+.photo {
+  background: var(--line);
+  color: var(--muted);
+  font-size: 2.5rem;
+}
+.photo img {
+  filter: grayscale(1);
+}

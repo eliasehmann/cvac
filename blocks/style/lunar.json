@@ -1,0 +1,24 @@
+{
+  "about": "Deep indigo, weightless type",
+  "color": "#a695ff",
+  "colors": ["#a695ff", "#ffb86b", "#5fd7ff", "#ff8fb8"],
+  "paper": "#0b0a1c",
+  "fonts": [
+    {
+      "family": "Sora",
+      "file": "@fontsource-variable/sora/files/sora-latin-wght-normal.woff2",
+      "weight": "100 800"
+    },
+    {
+      "family": "Sora",
+      "file": "@fontsource-variable/sora/files/sora-latin-ext-wght-normal.woff2",
+      "weight": "100 800",
+      "range": "ext"
+    },
+    {
+      "family": "Mrs Saint Delafield",
+      "file": "@fontsource/mrs-saint-delafield/files/mrs-saint-delafield-latin-400-normal.woff2",
+      "weight": "400"
+    }
+  ]
+}

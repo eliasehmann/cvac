@@ -1,0 +1,75 @@
+/* Headers with a drawing: the picture on top, then main text with a side column at the right. */
+.art {
+  display: block;
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  pointer-events: none;
+  overflow: visible;
+}
+.art text {
+  font-family: var(--body);
+  fill: currentColor;
+}
+.art .label {
+  font-size: 2.5px;
+  font-weight: 450;
+}
+[data-art] .head,
+[data-art] .photo {
+  position: relative;
+  z-index: 1;
+}
+[data-art] .main,
+[data-art] .side {
+  padding: 2.5rem 1.5rem;
+}
+[data-art] .photo {
+  order: -1;
+  width: 11rem;
+  margin: 3rem auto 0;
+}
+[data-art] .head {
+  padding: 2rem 1.5rem 1rem;
+}
+@media screen and (max-width: 59.99rem) {
+  .art {
+    width: 60rem;
+    left: -18rem;
+    opacity: 0.5;
+  }
+  .art .label {
+    display: none;
+  }
+  [data-art] .sheet {
+    overflow: hidden;
+  }
+}
+@media (min-width: 60rem), print {
+  [data-art] .sheet {
+    --pt: calc(9 * var(--u));
+    grid-template-columns: calc(14 * var(--u)) minmax(0, 1fr) calc(50 * var(--u)) calc(14 * var(--u));
+    grid-template-rows: calc(var(--ah) * var(--u)) 1fr auto;
+  }
+  [data-art] .head {
+    grid-area: 1 / 2 / 2 / 4;
+    padding: calc(15 * var(--u)) 0 0;
+  }
+  [data-art] .photo {
+    order: 0;
+    position: absolute;
+    margin: 0;
+    width: calc(var(--pd) * var(--u));
+    left: calc((var(--px) - var(--pd) / 2) * var(--u));
+    top: calc((var(--py) - var(--pd) / 2) * var(--u));
+  }
+  [data-art] .main {
+    grid-area: 2 / 2;
+    padding: var(--pt) calc(11 * var(--u)) 0 0;
+  }
+  [data-art] .side {
+    grid-area: 2 / 3;
+    padding: var(--pt) 0 0;
+  }
+}

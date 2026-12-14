@@ -1,0 +1,12 @@
+{
+  "for": "Product and marketing",
+  "about": "Gradient circle with contacts on its curve",
+  "header": "circle",
+  "timeline": "right",
+  "photo": "circle",
+  "style": "soft",
+  "show": {
+    "skills": "radar",
+    "languages": "segments"
+  }
+}

@@ -1,0 +1,62 @@
+/* A dark band across the page with a glow in the accent color. */
+.head {
+  grid-area: 1 / 1;
+  position: relative;
+  --strong: #fff;
+  --fg: #c9ccd9;
+  --muted: #9aa0b4;
+  --accent: color-mix(in srgb, var(--side) 50%, #fff);
+  --rule: rgb(255 255 255 / 0.25);
+  --line: rgb(255 255 255 / 0.2);
+  color: var(--fg);
+  padding: 10.5rem 1.5rem 3rem 3.6rem;
+  background:
+    radial-gradient(circle, rgb(255 255 255 / 0.11) 0.06rem, transparent 0.07rem) 0 0 / 1.1rem 1.1rem,
+    radial-gradient(90% 160% at 88% 0, color-mix(in srgb, var(--side) 48%, transparent), transparent 70%),
+    #0d0f18;
+}
+.photo {
+  grid-area: 1 / 1;
+  z-index: 1;
+  align-self: start;
+  width: 6.5rem;
+  margin: 2.5rem 0 0 1.2rem;
+  background-color: var(--side);
+}
+.main {
+  padding: 2.5rem 1.5rem 2.5rem var(--main-pl, 1.5rem);
+}
+.side {
+  padding: 0 1.5rem 3rem;
+}
+[data-photo="circle"] .photo {
+  box-shadow:
+    0 0 0 4px #0d0f18,
+    0 0 0 6px var(--side);
+}
+@media (min-width: 60rem), print {
+  .sheet {
+    --h1w: calc(136 * var(--u));
+    --pt: calc(11 * var(--u));
+    grid-template-columns: minmax(0, 1fr) calc(50 * var(--u)) calc(14 * var(--u));
+    grid-template-rows: auto 1fr auto;
+  }
+  .head {
+    grid-area: 1 / 1 / 2 / -1;
+    padding: calc(18 * var(--u)) calc(14 * var(--u)) calc(13 * var(--u)) calc(58 * var(--u));
+    min-height: calc(66 * var(--u));
+    align-content: center;
+  }
+  .photo {
+    width: calc(38 * var(--u));
+    margin: calc(14 * var(--u)) 0 0 calc(8 * var(--u));
+  }
+  .main {
+    grid-area: 2 / 1;
+    padding: var(--pt) calc(11 * var(--u)) 0 var(--main-pl, calc(14 * var(--u)));
+  }
+  .side {
+    grid-area: 2 / 2;
+    padding: var(--pt) 0 0;
+  }
+}

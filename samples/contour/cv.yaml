@@ -1,0 +1,57 @@
+# yaml-language-server: $schema=../../schema/cv.schema.json
+cvac: 1
+lang: en
+person:
+  name: Clara Winter
+  headline: Geospatial Developer
+  photo: photo.svg
+  address: Innsbruck
+  email: clara@example.com
+  links:
+    - { label: clara.example.com, url: "https://clara.example.com" }
+  profiles: { github: clara-example, linkedin: clara-example }
+sections:
+  - type: experience
+    items:
+      - title: Geospatial Developer
+        org: Alpenkarte
+        start: 2021-03
+        end: present
+        highlights:
+          - Built a map service for avalanche warnings, with 90,000 requests a day in winter.
+          - Computed elevation models of the Alps accurate to one meter.
+      - title: Research Associate
+        org: University of Innsbruck
+        start: 2018-01
+        end: 2021-02
+        highlights:
+          - Measured the retreat of 62 glaciers from satellite images.
+          - Published a terrain analysis tool that eleven institutes use today.
+  - type: education
+    items:
+      - title: "Master of Science, Geoinformatics"
+        org: University of Salzburg
+        start: 2015-10
+        end: 2017-12
+      - title: "Bachelor of Science, Geography"
+        org: University of Vienna
+        start: 2012-10
+        end: 2015-09
+  - type: skills
+    items:
+      - { name: QGIS, level: 10 }
+      - { name: Python, level: 9 }
+      - { name: PostgreSQL, level: 9 }
+      - { name: Leaflet, level: 8 }
+      - { name: Rust, level: 6 }
+      - { name: Docker, level: 7 }
+  - type: languages
+    items:
+      - { name: German, level: native }
+      - { name: English, level: C1 }
+      - { name: Italian, level: B2 }
+  - type: interests
+    items:
+      - { name: Ski touring, icon: mountain-snow }
+      - { name: Cartography, icon: map }
+      - { name: Bivouacs, icon: tent }

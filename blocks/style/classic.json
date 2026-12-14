@@ -1,0 +1,46 @@
+{
+  "about": "Light spaced capitals and hairlines",
+  "color": "#566066",
+  "colors": ["#566066", "#33475b", "#4f5d4e", "#6b4a4f"],
+  "paper": "#ffffff",
+  "fonts": [
+    {
+      "family": "Figtree",
+      "file": "@fontsource-variable/figtree/files/figtree-latin-wght-normal.woff2",
+      "weight": "300 900"
+    },
+    {
+      "family": "Figtree",
+      "file": "@fontsource-variable/figtree/files/figtree-latin-ext-wght-normal.woff2",
+      "weight": "300 900",
+      "range": "ext"
+    },
+    {
+      "family": "Mrs Saint Delafield",
+      "file": "@fontsource/mrs-saint-delafield/files/mrs-saint-delafield-latin-400-normal.woff2",
+      "weight": "400"
+    },
+    {
+      "family": "Slate Name",
+      "file": "./blocks/style/fonts/name-latin.woff2",
+      "weight": "300 900"
+    },
+    {
+      "family": "Slate Name",
+      "file": "./blocks/style/fonts/name-latin-ext.woff2",
+      "weight": "300 900",
+      "range": "ext"
+    },
+    {
+      "family": "Slate Caps",
+      "file": "./blocks/style/fonts/caps-latin.woff2",
+      "weight": "300 900"
+    },
+    {
+      "family": "Slate Caps",
+      "file": "./blocks/style/fonts/caps-latin-ext.woff2",
+      "weight": "300 900",
+      "range": "ext"
+    }
+  ]
+}

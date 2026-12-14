@@ -1,0 +1,12 @@
+{
+  "about": "Your skills build a city",
+  "for": "Backend and mobile",
+  "header": "skyline",
+  "timeline": "right",
+  "photo": "circle",
+  "style": "soft",
+  "show": {
+    "skills": "tags",
+    "languages": "segments"
+  }
+}

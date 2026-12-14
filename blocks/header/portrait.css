@@ -1,0 +1,109 @@
+/* One large duotone portrait that runs to the paper edge and melts into a colored column. */
+.photo {
+  order: -1;
+  border-radius: 0 !important;
+  aspect-ratio: auto;
+  height: 24rem;
+  width: 100%;
+  background: var(--side) !important;
+  isolation: isolate;
+  color: var(--on-side);
+  font-size: 5rem;
+  font-weight: 100;
+}
+.photo img {
+  filter: grayscale(1) contrast(1.12) brightness(1.12);
+  mix-blend-mode: multiply;
+  object-position: 50% 20%;
+  border-radius: 0 !important;
+  clip-path: none !important;
+}
+.photo::before,
+.photo::after {
+  display: none !important;
+}
+.head {
+  padding: 2.5rem 1.5rem 1rem;
+}
+.main,
+.side {
+  padding: 2.5rem 1.5rem;
+}
+.contact {
+  display: grid;
+  gap: 0;
+}
+.contact > div {
+  border-top: 1px solid var(--line);
+  padding: 0.5rem 0;
+}
+.contact > div:last-child {
+  border-bottom: 1px solid var(--line);
+}
+.contact p {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 1.4rem;
+}
+.side {
+  background: var(--side);
+  --fg: var(--on-side);
+  --strong: var(--on-side);
+  --muted: var(--on-side);
+  --accent: var(--on-side);
+  --el: var(--on-side);
+  --bar: var(--on-side);
+  --soft: var(--on-side-soft);
+  --bar-track: var(--on-side-soft);
+  --line: color-mix(in srgb, var(--on-side) 30%, transparent);
+  --paper: var(--side);
+  color: var(--fg);
+}
+.side h2 .icon,
+.side h2::after {
+  display: none !important;
+}
+@media (min-width: 60rem), print {
+  .sheet {
+    --w: calc(78 * var(--u));
+    --h1w: calc(102 * var(--u));
+    --pt: calc(11 * var(--u));
+    grid-template-columns: var(--w) minmax(0, 1fr);
+    grid-template-rows: calc(112 * var(--u)) 1fr auto;
+    background: linear-gradient(to right, var(--side) var(--w), var(--paper) var(--w));
+  }
+  .photo {
+    order: 0;
+    grid-area: 1 / 1;
+    height: 100%;
+  }
+  .head {
+    grid-area: 1 / 2;
+    align-self: end;
+    padding: 0 calc(14 * var(--u)) calc(2 * var(--u)) calc(12 * var(--u));
+  }
+  .side {
+    grid-area: 2 / 1 / 4 / 2;
+    background: none;
+    padding: var(--pt) calc(14 * var(--u));
+  }
+  .main {
+    grid-area: 2 / 2;
+    padding: var(--pt) calc(14 * var(--u)) 0 calc(12 * var(--u));
+  }
+}
+@media print {
+  .sheet {
+    background: none;
+    --gs: 7mm;
+    --ge: 4mm;
+  }
+  .strip {
+    display: block;
+    position: fixed;
+    z-index: -1;
+    inset: -1mm auto -1mm 0;
+    width: 78mm;
+    background: var(--side);
+  }
+}

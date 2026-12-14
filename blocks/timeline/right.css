@@ -1,0 +1,18 @@
+/* Dates align at the right edge. */
+.main .when {
+  text-align: left;
+}
+.main .dur {
+  display: block;
+  font-size: 0.95em;
+  color: var(--muted);
+}
+@media (min-width: 60rem), print {
+  /* Floating keeps long text clear of the dates, however many there are. */
+  .main .when {
+    float: right;
+    margin-left: 1rem;
+    text-align: right;
+    padding-top: 0.2rem;
+  }
+}

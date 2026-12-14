@@ -1,0 +1,12 @@
+{
+  "about": "Your career as a watch face",
+  "for": "IT management and consulting",
+  "header": "dial",
+  "timeline": "divider",
+  "photo": "circle",
+  "style": "fine",
+  "show": {
+    "skills": "bars",
+    "languages": "scale"
+  }
+}

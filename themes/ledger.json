@@ -1,0 +1,11 @@
+{
+  "for": "Software and data",
+  "about": "Every entry starts like a line in a table of contents",
+  "header": "top",
+  "timeline": "leader",
+  "photo": "square",
+  "style": "index",
+  "show": {
+    "skills": "tags"
+  }
+}

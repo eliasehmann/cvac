@@ -1,0 +1,67 @@
+# yaml-language-server: $schema=../../schema/cv.schema.json
+cvac: 1
+lang: en
+person:
+  name: Nora Falk
+  headline: Senior Product Manager, Growth and Mobile
+  photo: photo.svg
+  born: 22 August 1993
+  address: Frankfurt
+  email: nora@example.com
+  phone: +49 69 90009 012
+  links:
+    - { label: norafalk.example.com, url: https://norafalk.example.com }
+  profiles: { linkedin: nora-example, medium: nora-example, x: nora-example }
+sections:
+  - type: stats
+    items:
+      - { value: 480k, label: active users built up }
+      - { value: +54%, label: more sign-ups }
+      - { value: "24", label: people in three teams }
+  - type: experience
+    items:
+      - title: Senior Product Manager
+        org: Pfennig Banking
+        start: 2021-05
+        end: present
+        highlights:
+          - Launched a new onboarding that raised completed account openings from 41 to 63%.
+          - Owned the roadmap for three teams with 24 people.
+          - Made monthly user interviews a fixed part of planning.
+      - title: Product Manager
+        org: Wegweiser Reisen
+        start: 2018-02
+        end: 2021-04
+        highlights:
+          - Grew the app from zero to 480,000 active users.
+          - Cut abandoned bookings by a quarter with 30 experiments.
+      - title: Marketing Manager
+        org: Blattgold Verlag
+        start: 2016-01
+        end: 2018-01
+        highlights:
+          - Built a newsletter with 90,000 subscribers.
+  - type: education
+    items:
+      - title: Master of Science, Business Psychology
+        org: Goethe University Frankfurt
+        start: 2013-10
+        end: 2015-12
+  - type: skills
+    items:
+      - { name: Strategy, level: 9 }
+      - { name: Analytics, level: 8 }
+      - { name: Research, level: 9 }
+      - { name: Scrum, level: 10 }
+      - { name: SQL, level: 6 }
+      - { name: Figma, level: 7 }
+  - type: languages
+    items:
+      - { name: German, level: native }
+      - { name: English, level: C2 }
+      - { name: Spanish, level: B2 }
+  - type: sliders
+    items:
+      - { left: Data, right: Intuition, value: 3 }
+      - { left: Planning, right: Trying, value: 7 }
+      - { left: Detail, right: Vision, value: 6 }

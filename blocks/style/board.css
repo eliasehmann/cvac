@@ -1,0 +1,114 @@
+:root {
+  --body: "Geist", system-ui, sans-serif;
+  --mono: "Geist Mono", ui-monospace, monospace;
+  --paper: #0b1211;
+  --ground: #060a09;
+  --fg: #9fb0ab;
+  --strong: #f1f6f4;
+  --muted: #84968f;
+  --line: rgb(255 255 255 / 0.12);
+  --rule: var(--line);
+  --accent: var(--tint);
+  --el: var(--shape);
+  --chip: #111a18;
+  --h1: 4.1rem;
+  --cw: 0.56;
+}
+html {
+  color-scheme: dark !important;
+  background: var(--ground);
+  font-weight: 380;
+}
+h1 {
+  font-weight: 250;
+  line-height: 1;
+  letter-spacing: -0.045em;
+}
+.headline {
+  margin-top: 0.9rem;
+  font: 400 0.98rem / 1.5 var(--mono);
+  color: var(--accent);
+}
+.contact {
+  margin-top: 1.4rem;
+  font: 400 0.8rem / 1.4 var(--mono);
+}
+.contact > div {
+  gap: 0.65rem;
+}
+.contact .icon {
+  font-size: 1rem;
+  color: var(--accent);
+}
+.social {
+  font: 400 0.8rem / 1.4 var(--mono);
+}
+.social .logo {
+  color: var(--accent);
+}
+h2 {
+  font: 500 0.92rem / 1.2 var(--mono);
+  gap: 0.6rem;
+  margin-bottom: 1.3rem;
+  color: var(--accent);
+}
+h2 .icon {
+  order: -1;
+  font-size: 1.05rem;
+}
+h3 {
+  font-weight: 550;
+  font-size: 1.1rem;
+  letter-spacing: -0.015em;
+  line-height: 1.35;
+}
+.org {
+  color: var(--strong);
+}
+.org b {
+  font-weight: 400;
+}
+.when {
+  font-family: var(--mono);
+  font-size: 0.78rem;
+  color: var(--muted);
+}
+.what > ul:not(.tags),
+.what p + p {
+  margin-top: 0.35rem;
+}
+.what > ul:not(.tags) > li::before {
+  border-radius: 0;
+  background: var(--accent);
+}
+ul.tags li {
+  border: 1px solid color-mix(in srgb, var(--accent) 45%, transparent);
+  border-radius: 4px;
+  padding: 0.15rem 0.55rem;
+  font: 400 0.76rem / 1.5 var(--mono);
+  color: var(--strong);
+}
+.side .name {
+  color: var(--strong);
+}
+.note {
+  font: 400 0.72rem var(--mono);
+  color: var(--muted);
+}
+.bar {
+  height: 2px;
+}
+ul.icons .icon {
+  color: var(--el);
+  font-size: 1.4rem;
+}
+.photo {
+  background: var(--side);
+  color: var(--on-side);
+  font-size: 3rem;
+}
+@media print {
+  :root {
+    --ground: var(--paper);
+  }
+}

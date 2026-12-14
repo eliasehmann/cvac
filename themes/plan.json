@@ -1,0 +1,11 @@
+{
+  "for": "Architecture and engineering",
+  "about": "A technical drawing with a to-scale timeline",
+  "header": "sheet",
+  "timeline": "ruler",
+  "photo": "square",
+  "style": "draft",
+  "show": {
+    "languages": "scale"
+  }
+}

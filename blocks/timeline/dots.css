@@ -1,0 +1,37 @@
+/* A thin line with a dot per entry, glowing for the current one. */
+.main .entries {
+  border-left: 1px solid var(--line);
+  margin-left: 0.6rem;
+}
+.main .entry {
+  padding-left: 1.6rem;
+}
+.main .entry::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.5rem;
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 50%;
+  background: color-mix(in srgb, var(--muted) 65%, var(--paper));
+  transform: translateX(calc(-50% - 0.5px));
+}
+.main .entry.now::before {
+  background: var(--accent);
+  box-shadow:
+    0 0 0 0.28rem color-mix(in srgb, var(--accent) 25%, var(--paper)),
+    0 0 0 0.62rem color-mix(in srgb, var(--accent) 10%, var(--paper));
+}
+.entry.now .when {
+  color: var(--accent);
+}
+@media (min-width: 60rem), print {
+  /* Floating keeps long text clear of the dates, however many there are. */
+  .main .when {
+    float: right;
+    margin-left: 1rem;
+    text-align: right;
+    padding-top: 0.15rem;
+  }
+}

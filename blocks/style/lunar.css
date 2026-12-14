@@ -1,0 +1,124 @@
+:root {
+  --body: "Sora", system-ui, sans-serif;
+  --paper: #0b0a1c;
+  --ground: #060511;
+  --fg: #a9a6c6;
+  --strong: #f5f3ff;
+  --muted: #8f8bb3;
+  --line: rgb(255 255 255 / 0.12);
+  --rule: var(--line);
+  --accent: var(--tint);
+  --el: var(--shape);
+  --chip: #15132c;
+  --h1: 3.9rem;
+  --cw: 0.62;
+}
+html {
+  color-scheme: dark !important;
+  background: var(--ground);
+  font-weight: 300;
+  font-size: 15px;
+}
+h1 {
+  font-weight: 200;
+  line-height: 1.06;
+  letter-spacing: -0.045em;
+}
+.headline {
+  margin-top: 1rem;
+  font-size: 1.1rem;
+  color: var(--accent);
+}
+.contact {
+  margin-top: 1.5rem;
+  font-size: 0.84rem;
+}
+.contact > div {
+  gap: 0.65rem;
+}
+.contact .icon {
+  font-size: 1.05rem;
+  color: var(--accent);
+}
+.contact,
+.social {
+  color: color-mix(in srgb, var(--strong) 82%, transparent);
+}
+.social .logo {
+  color: var(--accent);
+}
+h2 {
+  font-weight: 300;
+  font-size: 1.3rem;
+  letter-spacing: -0.03em;
+  line-height: 1.2;
+  gap: 0.7rem;
+  margin-bottom: 1.2rem;
+}
+h2 .icon {
+  order: -1;
+  font-size: 1.15rem;
+  color: var(--accent);
+}
+.side h2 {
+  font-size: 1.05rem;
+}
+h3 {
+  font-weight: 500;
+  font-size: 1.02rem;
+  letter-spacing: -0.02em;
+  line-height: 1.4;
+}
+.org b {
+  font-weight: 400;
+  color: var(--accent);
+}
+.when {
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+.what > ul:not(.tags),
+.what p + p {
+  margin-top: 0.4rem;
+}
+.what > ul:not(.tags) > li::before {
+  background: var(--accent);
+}
+ul.tags li {
+  border: 0;
+  border-radius: 99px;
+  padding: 0.2rem 0.75rem;
+  background: color-mix(in srgb, var(--accent) 16%, transparent);
+  color: var(--strong);
+}
+.side .name {
+  color: inherit;
+}
+.note {
+  font-weight: 400;
+  color: var(--muted);
+}
+ul.icons .icon {
+  color: var(--el);
+  font-size: 1.45rem;
+}
+.seg-row span {
+  border-radius: 9px;
+  height: 0.35rem;
+}
+.stats b {
+  font-size: 2.5rem;
+}
+.photo {
+  background: var(--side);
+  color: var(--on-side);
+  font-size: 3rem;
+}
+@media print {
+  :root {
+    --ground: var(--paper);
+  }
+  html {
+    font-size: 8.1pt;
+  }
+}

@@ -1,0 +1,64 @@
+/* The name runs up the left edge like a book's spine. Text in two columns to its right. */
+.art {
+  display: none;
+}
+.art .spine {
+  font-weight: 200;
+  letter-spacing: -0.02em;
+  fill: var(--accent);
+}
+[data-art] .sheet {
+  padding: 3rem 1.5rem;
+  gap: 2.5rem;
+}
+[data-art] .head,
+[data-art] .main,
+[data-art] .side {
+  padding: 0;
+}
+[data-art] .photo {
+  order: -1;
+  width: 7rem;
+  margin: 0;
+}
+@media (min-width: 60rem), print {
+  .art {
+    display: block;
+    width: calc(40 * var(--u));
+    height: calc(282 * var(--u));
+  }
+  [data-art] .sheet {
+    --pt: calc(10 * var(--u));
+    --h1w: calc(90 * var(--u));
+    padding: 0;
+    gap: 0;
+    grid-template-columns: calc(50 * var(--u)) minmax(0, 1fr) calc(48 * var(--u)) calc(14 * var(--u));
+    grid-template-rows: auto 1fr;
+  }
+  [data-art] .head {
+    grid-area: 1 / 2;
+    padding: calc(16 * var(--u)) calc(10 * var(--u)) 0 0;
+  }
+  [data-art] .photo {
+    grid-area: 1 / 3;
+    position: relative;
+    left: auto;
+    top: auto;
+    align-self: start;
+    width: calc(32 * var(--u));
+    margin-top: calc(16 * var(--u));
+  }
+  [data-art] .main {
+    grid-area: 2 / 2;
+    padding: var(--pt) calc(10 * var(--u)) 0 0;
+  }
+  [data-art] .side {
+    grid-area: 2 / 3;
+    padding: var(--pt) 0 0;
+  }
+}
+@media print {
+  [data-art] .sheet {
+    --pt: 9mm;
+  }
+}

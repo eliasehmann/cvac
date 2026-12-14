@@ -1,0 +1,11 @@
+# docker compose up -d, then run "docker compose logs" for the addresses to open. They contain a key: share them with no one.
+services:
+  cvac:
+    build: .
+    init: true
+    restart: unless-stopped
+    # Only this computer can open it. The preview can show and change your private fields.
+    ports: ["127.0.0.1:4321:4321"]
+    volumes: ["${CV_DIR:-./example}:/cv"]
+    # File events don't always cross from the computer into a container, so cvac looks for changes once a second.
+    environment: { CVAC_POLL: "1" }

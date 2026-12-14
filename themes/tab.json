@@ -1,0 +1,12 @@
+{
+  "for": "Students and first jobs",
+  "about": "Headings on colored tabs, like a binder",
+  "header": "top",
+  "timeline": "right",
+  "photo": "rounded",
+  "style": "binder",
+  "show": {
+    "skills": "tags",
+    "languages": "dots"
+  }
+}

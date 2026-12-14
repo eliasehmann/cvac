@@ -1,0 +1,86 @@
+/* Every entry drawn to scale as a dimension line, then listed with its length. */
+.track {
+  position: relative;
+  margin-top: 2.6rem;
+  padding-top: 1.5rem;
+  overflow: hidden;
+}
+.main > .track {
+  margin-top: 0;
+}
+.ticks span {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  font-size: 0.74rem;
+  line-height: 1;
+  color: var(--muted);
+  padding-left: 0.25rem;
+  border-left: 1px solid var(--line);
+}
+.row {
+  position: relative;
+  height: 2.05rem;
+}
+.seg {
+  position: absolute;
+  bottom: 0.25rem;
+  height: 0.95rem;
+  white-space: nowrap;
+  font-size: 0.8rem;
+  line-height: 1;
+  color: var(--strong);
+  border-bottom: 1px solid var(--accent);
+  padding-inline: 0.45rem;
+}
+.seg b {
+  font-weight: 600;
+  background: var(--paper);
+  padding-right: 0.35rem;
+}
+.seg .len {
+  font-style: normal;
+  color: var(--accent);
+  background: var(--paper);
+}
+.seg.flip {
+  direction: rtl;
+}
+.seg.flip > * {
+  unicode-bidi: isolate;
+  direction: ltr;
+  display: inline-block;
+}
+.seg.flip b {
+  padding: 0 0 0 0.35rem;
+}
+.seg::before,
+.seg::after {
+  content: "";
+  position: absolute;
+  bottom: -0.31rem;
+  width: 0.6rem;
+  height: 0.6rem;
+  background: linear-gradient(120deg, transparent 45%, var(--accent) 45% 56%, transparent 56%);
+}
+.seg::before {
+  left: -0.3rem;
+}
+.seg::after {
+  right: -0.3rem;
+}
+.main .dur {
+  display: block;
+  color: var(--accent);
+}
+@media screen and (max-width: 59.99rem) {
+  .track {
+    display: none;
+  }
+}
+@media (min-width: 60rem), print {
+  .main .entry {
+    display: grid;
+    grid-template-columns: 10.2rem minmax(0, 1fr);
+  }
+}

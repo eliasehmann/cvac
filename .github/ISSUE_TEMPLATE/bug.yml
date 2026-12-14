@@ -1,0 +1,26 @@
+name: Something is wrong
+description: cvac crashed, printed something odd, or a design looks broken.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Please leave out anything personal. A CV with invented details that shows the problem helps most.
+  - type: textarea
+    id: what
+    attributes: { label: What happened, and what you expected }
+    validations: { required: true }
+  - type: textarea
+    id: files
+    attributes:
+      label: The smallest cv.yaml and design.yaml that show it
+      render: yaml
+  - type: input
+    id: version
+    attributes: { label: "cvac --version, node --version and your system", placeholder: "0.1.0, v24.11.0, macOS 15" }
+    validations: { required: true }
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where
+      multiple: true
+      options: [PDF, website, editor, gallery, check (error messages), Docker]

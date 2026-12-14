@@ -1,0 +1,15 @@
+/* Dates on the left, a hairline, text on the right. */
+.main .entry .when {
+  color: inherit;
+  font-size: 0.95em;
+}
+@media (min-width: 60rem), print {
+  .main .entry {
+    display: grid;
+    grid-template-columns: 10.2rem minmax(0, 1fr);
+  }
+  .main .entry .what {
+    border-left: 1px solid var(--line);
+    padding-left: 1.5rem;
+  }
+}

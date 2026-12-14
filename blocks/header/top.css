@@ -1,0 +1,78 @@
+/* Name on top, photo at the right, side sections in a row at the end. */
+.sheet {
+  padding: 3rem 1.5rem;
+  gap: 2.75rem;
+}
+.photo {
+  order: -1;
+  width: 9rem;
+}
+.main {
+  display: contents;
+}
+.main > *,
+.side,
+.track {
+  grid-column: 1 / -1;
+  min-width: 0;
+}
+.side {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2.5rem 3rem;
+}
+.side .sec {
+  flex: 1 1 11rem;
+  min-width: 0;
+  break-inside: avoid;
+}
+.side .sec:has(li:nth-child(5)) {
+  flex: 2 1 18rem;
+}
+.side :is(.bars, .dots):has(li:nth-child(5)) {
+  grid-template-columns: 1fr 1fr;
+  column-gap: 2rem;
+}
+.side ul.icons {
+  grid-template-columns: auto auto;
+  justify-content: start;
+  gap: 1rem 2rem;
+}
+@media (min-width: 60rem), print {
+  .sheet {
+    --h1w: calc(135 * var(--u));
+    padding: calc(14 * var(--u)) calc(16 * var(--u));
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-content: start;
+  }
+  .photo {
+    order: 0;
+    align-self: start;
+    width: calc(34 * var(--u));
+  }
+}
+@media print {
+  .sheet {
+    padding: 0 16mm;
+    gap: 0 10mm;
+  }
+  .main {
+    display: contents;
+  }
+  .sec {
+    margin-top: var(--gs) !important;
+  }
+  .side {
+    display: flex;
+    margin-top: var(--gs);
+    gap: 6mm 9mm;
+  }
+  .side .sec {
+    margin-top: 0 !important;
+    flex-basis: 9rem;
+  }
+}
+
+.sign {
+  order: 1;
+}

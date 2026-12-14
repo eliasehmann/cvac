@@ -1,0 +1,24 @@
+{
+  "about": "Ultra-thin type, black on white",
+  "color": "#c5b5ff",
+  "colors": ["#c5b5ff", "#ffb199", "#b7e4c0", "#ffd95c"],
+  "paper": "#ffffff",
+  "fonts": [
+    {
+      "family": "Urbanist",
+      "file": "@fontsource-variable/urbanist/files/urbanist-latin-wght-normal.woff2",
+      "weight": "100 900"
+    },
+    {
+      "family": "Urbanist",
+      "file": "@fontsource-variable/urbanist/files/urbanist-latin-ext-wght-normal.woff2",
+      "weight": "100 900",
+      "range": "ext"
+    },
+    {
+      "family": "Mrs Saint Delafield",
+      "file": "@fontsource/mrs-saint-delafield/files/mrs-saint-delafield-latin-400-normal.woff2",
+      "weight": "400"
+    }
+  ]
+}

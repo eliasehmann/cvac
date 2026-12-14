@@ -1,0 +1,12 @@
+{
+  "about": "A landscape grown from your name",
+  "for": "Geodata and research",
+  "header": "contour",
+  "timeline": "right",
+  "photo": "circle",
+  "style": "air",
+  "show": {
+    "skills": "bars",
+    "languages": "scale"
+  }
+}

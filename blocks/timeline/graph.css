@@ -1,0 +1,210 @@
+/* The career as a Git graph. Each section after the first is a branch. Down the page is back in time. */
+.sheet {
+  --t: 0.5rem;
+  --nx: 1.6rem;
+  --p: 2.9rem;
+  --pl: 0rem;
+  --l1: color-mix(in srgb, #009b84 78%, var(--strong));
+  --l2: color-mix(in srgb, #e8452e 78%, var(--strong));
+  --l3: color-mix(in srgb, #c98200 78%, var(--strong));
+  --l0: var(--tint);
+}
+.main {
+  position: relative;
+  gap: 0;
+}
+.main::before {
+  content: "";
+  position: absolute;
+  left: calc(var(--pl) + var(--t));
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: var(--l0);
+  transform: translateX(-50%);
+  margin: 0 !important;
+}
+.main .sec {
+  --c: var(--l0);
+  --lane: var(--t);
+  position: relative;
+  padding-left: var(--p);
+  padding-bottom: 2.6rem;
+  margin-top: 0 !important;
+}
+.main .sec:nth-of-type(n + 2) {
+  --lane: var(--nx);
+}
+.main .sec:nth-of-type(2) {
+  --c: var(--l1);
+}
+.main .sec:nth-of-type(3) {
+  --c: var(--l2);
+}
+.main .sec:nth-of-type(n + 4) {
+  --c: var(--l3);
+}
+.main .sec:nth-of-type(n + 2)::before {
+  content: "";
+  position: absolute;
+  left: var(--lane);
+  top: 1.9rem;
+  bottom: 2.6rem;
+  width: 2px;
+  background: linear-gradient(var(--c) 75%, transparent);
+  transform: translateX(-50%);
+}
+.main .sec:nth-of-type(n + 2) .fork {
+  display: block;
+  position: absolute;
+  left: var(--t);
+  top: -0.6rem;
+  width: calc(var(--nx) - var(--t));
+  height: 2.55rem;
+  overflow: visible;
+  fill: none;
+  stroke: var(--c);
+  stroke-width: 2px;
+}
+.main .sec > h2 {
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  gap: 0.45rem;
+  font:
+    500 0.78rem / 1 "Geist Mono",
+    ui-monospace,
+    monospace;
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--c);
+  background: color-mix(in srgb, var(--c) 10%, var(--paper));
+  border-radius: 99px;
+  padding: 0.48rem 0.85rem 0.48rem 0.7rem;
+  margin-bottom: 1.3rem;
+  margin-left: -0.35rem;
+}
+.main .sec > h2 .icon {
+  display: inline-flex;
+  order: -1;
+  font-size: 0.95rem;
+  margin: 0;
+  padding: 0;
+  background: none;
+  color: inherit;
+}
+.main h2 svg {
+  stroke-width: 2 !important;
+}
+.main .sec > h2::after {
+  display: none !important;
+}
+.main .entry::before {
+  content: "";
+  position: absolute;
+  left: calc(var(--lane) - var(--p));
+  top: 0.2rem;
+  width: 0.82rem;
+  height: 0.82rem;
+  border-radius: 50%;
+  border: 2px solid var(--c);
+  background: var(--paper);
+  transform: translateX(-50%);
+}
+.main .entry.now::before {
+  background: var(--c);
+  box-shadow: 0 0 0 0.32rem color-mix(in srgb, var(--c) 20%, var(--paper));
+}
+.main .when {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.1rem 0.8rem;
+  font:
+    400 0.76rem / 1.6 "Geist Mono",
+    ui-monospace,
+    monospace;
+  color: var(--muted);
+}
+.main .dur {
+  display: inline;
+  color: var(--c);
+}
+.main .org b {
+  color: inherit;
+}
+.main .sec:has(> .repos)::before {
+  background: linear-gradient(var(--c) 55%, transparent) !important;
+}
+[data-header="side"] .sheet {
+  --pl: 1.5rem;
+}
+[data-header="portrait"] .sheet,
+[data-header="circle"] .sheet,
+[data-header="glow"] .sheet {
+  --pl: 1.5rem;
+}
+[data-header="band"] .sheet {
+  --t: 1.6rem;
+  --nx: 2.6rem;
+  --p: 3.6rem;
+  --main-pl: 0rem;
+}
+[data-header="band"] .head::after {
+  content: "";
+  position: absolute;
+  left: var(--t);
+  top: 6rem;
+  bottom: 0;
+  width: 2px;
+  background: var(--l0);
+  transform: translateX(-50%);
+}
+[data-header="top"] .main {
+  display: block;
+  grid-column: 1 / -1;
+}
+@media (min-width: 60rem), print {
+  .sheet {
+    --nx: calc(7 * var(--u));
+    --p: calc(14 * var(--u));
+    --t: calc(2 * var(--u));
+  }
+  [data-header="side"] .sheet {
+    --pl: calc(14 * var(--u));
+  }
+  [data-header="portrait"] .sheet {
+    --pl: calc(12 * var(--u));
+  }
+  [data-header="circle"] .sheet {
+    --pl: calc(13 * var(--u));
+  }
+  [data-header="glow"] .sheet {
+    --pl: 0rem;
+  }
+  [data-header="band"] .sheet {
+    --t: calc(27 * var(--u));
+    --nx: calc(37 * var(--u));
+    --p: calc(50 * var(--u));
+  }
+  [data-header="band"] .head::after {
+    top: calc(30 * var(--u));
+  }
+  [data-header="band"] .hash {
+    display: block;
+    position: absolute;
+    left: calc(-46 * var(--u));
+    top: 0.22rem;
+    font:
+      400 0.68rem / 1.4 "Geist Mono",
+      monospace;
+    color: color-mix(in srgb, var(--muted) 85%, transparent);
+  }
+}
+@media print {
+  .main .sec {
+    padding-bottom: 7mm;
+  }
+  .main .sec:nth-of-type(n + 2)::before {
+    bottom: 7mm;
+  }
+}

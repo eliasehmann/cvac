@@ -1,0 +1,24 @@
+{
+  "about": "Tight grotesque, one strong color",
+  "color": "#e2231a",
+  "colors": ["#e2231a", "#1f4fe0", "#141414", "#f06a0f"],
+  "paper": "#ffffff",
+  "fonts": [
+    {
+      "family": "Inter Tight",
+      "file": "@fontsource-variable/inter-tight/files/inter-tight-latin-wght-normal.woff2",
+      "weight": "100 900"
+    },
+    {
+      "family": "Inter Tight",
+      "file": "@fontsource-variable/inter-tight/files/inter-tight-latin-ext-wght-normal.woff2",
+      "weight": "100 900",
+      "range": "ext"
+    },
+    {
+      "family": "Mrs Saint Delafield",
+      "file": "@fontsource/mrs-saint-delafield/files/mrs-saint-delafield-latin-400-normal.woff2",
+      "weight": "400"
+    }
+  ]
+}

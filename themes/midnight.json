@@ -1,0 +1,12 @@
+{
+  "for": "Cloud and DevOps",
+  "about": "Dark page, glowing accents, skill gauges",
+  "header": "glow",
+  "timeline": "dots",
+  "photo": "heptagon",
+  "style": "night",
+  "show": {
+    "skills": "orbit",
+    "languages": "segments"
+  }
+}

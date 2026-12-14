@@ -1,0 +1,24 @@
+{
+  "about": "Airy and calm, rounded sans",
+  "color": "#0c8a6d",
+  "colors": ["#0c8a6d", "#2f62e0", "#c2552d", "#8b46c9"],
+  "paper": "#ffffff",
+  "fonts": [
+    {
+      "family": "Manrope",
+      "file": "@fontsource-variable/manrope/files/manrope-latin-wght-normal.woff2",
+      "weight": "200 800"
+    },
+    {
+      "family": "Manrope",
+      "file": "@fontsource-variable/manrope/files/manrope-latin-ext-wght-normal.woff2",
+      "weight": "200 800",
+      "range": "ext"
+    },
+    {
+      "family": "Mrs Saint Delafield",
+      "file": "@fontsource/mrs-saint-delafield/files/mrs-saint-delafield-latin-400-normal.woff2",
+      "weight": "400"
+    }
+  ]
+}

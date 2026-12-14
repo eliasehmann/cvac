@@ -1,0 +1,154 @@
+/* A big gradient circle around the photo, with contact details along its edge. */
+:root {
+  --g: linear-gradient(
+    140deg,
+    oklch(from var(--side) calc(l + 0.14) calc(c * 0.75) calc(h + 55)),
+    var(--side) 52%,
+    oklch(from var(--side) calc(l - 0.1) c calc(h - 68))
+  );
+}
+.sheet {
+  overflow: hidden;
+  background: var(--paper);
+}
+.head {
+  padding: 1.5rem 1.5rem 0;
+}
+.photo {
+  order: -1;
+  width: 14rem;
+  margin: 2.5rem auto 0;
+  border: 0.5rem solid var(--paper) !important;
+  border-radius: 50% !important;
+  position: relative;
+  z-index: 1;
+  background-color: var(--paper);
+}
+.photo img {
+  clip-path: none !important;
+  border-radius: 50% !important;
+}
+.photo::before,
+.photo::after {
+  display: none !important;
+}
+.sheet::before {
+  content: "";
+  position: absolute;
+  width: 23rem;
+  height: 23rem;
+  border-radius: 50%;
+  background: var(--g);
+  left: 50%;
+  top: -5.5rem;
+  transform: translateX(-50%);
+}
+.contact .icon {
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 50%;
+  background: var(--g);
+  color: #fff !important;
+  font-size: 1.05rem;
+  align-items: center;
+  justify-content: center;
+  border: 0.2rem solid var(--paper);
+  box-shadow: 0 0 0 1px var(--line);
+}
+.contact .icon svg {
+  stroke-width: 1.8;
+}
+.main,
+.side {
+  padding: 2.5rem 1.5rem;
+}
+@media (min-width: 60rem), print {
+  .sheet {
+    --h1w: calc(78 * var(--u));
+    --pt: calc(15 * var(--u));
+    --cx: calc(40 * var(--u));
+    --cy: calc(45 * var(--u));
+    grid-template-columns: calc(14 * var(--u)) calc(56 * var(--u)) minmax(0, 1fr) calc(14 * var(--u));
+    grid-template-rows: calc(116 * var(--u)) 1fr auto;
+  }
+  .sheet::before {
+    width: calc(126 * var(--u));
+    height: calc(126 * var(--u));
+    left: calc(var(--cx) - 63 * var(--u));
+    top: calc(var(--cy) - 63 * var(--u));
+    transform: none;
+  }
+  .sheet::after {
+    content: "";
+    position: absolute;
+    width: calc(146 * var(--u));
+    height: calc(146 * var(--u));
+    left: calc(var(--cx) - 73 * var(--u));
+    top: calc(var(--cy) - 73 * var(--u));
+    border: 1px solid color-mix(in srgb, var(--side) 45%, var(--paper));
+    border-radius: 50%;
+  }
+  .photo {
+    order: 0;
+    position: absolute;
+    width: calc(84 * var(--u));
+    left: calc(var(--cx) - 42 * var(--u));
+    top: calc(var(--cy) - 42 * var(--u));
+    margin: 0;
+    border-width: calc(2 * var(--u)) !important;
+  }
+  .head {
+    grid-area: 1 / 1 / 2 / -1;
+    position: relative;
+    z-index: 2;
+    padding: calc(15 * var(--u)) calc(12 * var(--u)) 0 calc(119 * var(--u));
+  }
+  h1 {
+    border: 0 !important;
+  }
+  .contact {
+    display: block;
+    margin: 0;
+  }
+  .contact > div {
+    position: absolute;
+    --a0: calc(14deg + var(--i) * 13deg);
+    left: calc(var(--cx) + 73 * var(--u) * cos(var(--a0)) - 1.25rem);
+    top: calc(var(--cy) + 73 * var(--u) * sin(var(--a0)) - 1.25rem);
+  }
+  .contact > :nth-child(1) {
+    --i: 0;
+  }
+  .contact > :nth-child(2) {
+    --i: 1;
+  }
+  .contact > :nth-child(3) {
+    --i: 2;
+  }
+  .contact > :nth-child(4) {
+    --i: 3;
+  }
+  .social {
+    position: absolute;
+    left: calc(150 * var(--u));
+    top: calc(78 * var(--u));
+    display: grid;
+    gap: 0.7rem;
+    margin: 0;
+  }
+  .side {
+    grid-area: 2 / 2;
+    padding: var(--pt) 0 0;
+  }
+  .main {
+    grid-area: 2 / 3;
+    padding: var(--pt) 0 0 calc(13 * var(--u));
+  }
+}
+@media print {
+  .sheet {
+    padding-bottom: 2mm;
+    overflow: clip;
+    --gs: 7mm;
+  }
+}

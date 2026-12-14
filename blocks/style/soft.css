@@ -1,0 +1,145 @@
+:root {
+  --body: "Plus Jakarta Sans", system-ui, sans-serif;
+  --paper: #fff;
+  --ground: #ecebf1;
+  --fg: #5d5a6c;
+  --strong: #1d1930;
+  --muted: #716d80;
+  --line: #e6e3ee;
+  --rule: var(--line);
+  --accent: var(--tint);
+  --el: var(--shape);
+  --gr: linear-gradient(
+    90deg,
+    oklch(from var(--el) calc(l + 0.12) calc(c * 0.75) calc(h + 55)),
+    var(--el) 52%,
+    oklch(from var(--el) calc(l - 0.1) c calc(h - 68))
+  );
+  --h1: 4.4rem;
+  --cw: 0.58;
+}
+html {
+  color-scheme: light;
+  font-weight: 380;
+  line-height: 1.6;
+  word-spacing: 0.06em;
+}
+h1 {
+  font-weight: 200;
+  line-height: 1;
+  letter-spacing: -0.05em;
+}
+.headline {
+  margin-top: 1rem;
+  font-size: 1.12rem;
+  line-height: 1.45;
+  color: var(--accent);
+  font-weight: 500;
+}
+.contact {
+  margin-top: 1.6rem;
+  font-size: 0.86rem;
+  font-weight: 500;
+  color: var(--strong);
+}
+.contact .icon {
+  color: var(--accent);
+  font-size: 1.3rem;
+}
+.social {
+  font-weight: 500;
+  color: var(--strong);
+}
+.social .logo {
+  color: var(--accent);
+}
+h2 {
+  font-weight: 300;
+  font-size: 1.75rem;
+  line-height: 1.15;
+  letter-spacing: -0.035em;
+  margin-bottom: 1.4rem;
+}
+h2 .icon {
+  display: none;
+}
+.side h2 {
+  font-size: 1.4rem;
+  margin-bottom: 1.2rem;
+}
+h3 {
+  font-weight: 650;
+  font-size: 1.04rem;
+  letter-spacing: -0.015em;
+  line-height: 1.4;
+}
+.org b {
+  font-weight: 500;
+  color: var(--accent);
+}
+.when {
+  font-size: 0.82rem;
+  color: var(--muted);
+}
+.what ul,
+.what p + p {
+  margin-top: 0.35rem;
+}
+.what > ul:not(.tags) > li::before {
+  background: var(--accent);
+}
+.ring {
+  width: 4rem;
+}
+.ring b {
+  font-weight: 300;
+  color: var(--strong);
+}
+.ring svg {
+  stroke-width: 2.2;
+}
+.side .name {
+  font-weight: 500;
+  color: var(--strong);
+}
+.bar {
+  height: 4px;
+  border-radius: 9px;
+}
+.bar > span {
+  border-radius: 9px;
+  background: var(--gr);
+}
+ul.icons .icon {
+  color: var(--el);
+  font-size: 1.6rem;
+}
+.note {
+  font-weight: 500;
+  color: var(--muted);
+}
+.stats b {
+  font-size: 2.9rem;
+}
+.main .sec:has(> .stats) h2 {
+  display: none;
+}
+.seg-row {
+  gap: 4px;
+}
+.seg-row span {
+  border-radius: 50%;
+  height: auto;
+  aspect-ratio: 1;
+  max-width: 0.6rem;
+}
+.rail span {
+  box-shadow:
+    0 0 0 3px var(--paper),
+    0 0 0 4px var(--line);
+}
+.photo {
+  background: var(--side);
+  color: var(--on-side);
+  font-size: 3rem;
+}
