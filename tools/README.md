@@ -2,7 +2,7 @@
 
 ## space-font.py
 
-CSS `letter-spacing` above about 0.08em makes PDF readers, and applicant tracking systems, see `J O N A S` instead of `JONAS`. Designs that want widely tracked capitals use a copy of their font with the space built into every letter instead.
+CSS `letter-spacing` above about 0.05em makes PDF readers, and applicant tracking systems, see `J O N A S` or `EXPERIEN CE` instead of whole words. Where exactly it starts depends on the Chromium version and the font, and the browser tests check every design with the Chromium that `npx cvac setup` installs. Designs that want widely tracked capitals use a copy of their font with the space built into every letter instead.
 
 The slate style's fonts in `blocks/style/fonts/` are Figtree from `@fontsource-variable/figtree`, widened like this. It needs [uv](https://docs.astral.sh/uv/):
 

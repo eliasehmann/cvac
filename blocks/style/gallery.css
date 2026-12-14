@@ -46,7 +46,7 @@ h2 {
   font-weight: 700;
   font-size: 0.8rem;
   text-transform: uppercase;
-  letter-spacing: 0.07em;
+  letter-spacing: 0.05em; /* More reaches a PDF as broken words, see tools/README.md. */
   color: var(--accent);
   margin-bottom: 1rem;
 }

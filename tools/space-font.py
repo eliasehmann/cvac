@@ -1,6 +1,6 @@
 """Widen every glyph of a font, so tracked capitals stay readable as words in a PDF.
 
-CSS letter-spacing above roughly 0.08em makes PDF readers see "J O N A S".
+CSS letter-spacing above roughly 0.05em makes PDF readers see "J O N A S".
 Usage: uv run --with 'fonttools[woff]' tools/space-font.py in.woff2 out.woff2 0.42 "Family Name"
 """
 import sys

@@ -33,7 +33,7 @@ h1 {
   margin-top: 0.6rem;
   /* Real capitals, at the size Chromium would draw small caps. Newsreader has no small caps, and the ones Chromium makes up reach a PDF as single letters. */
   text-transform: uppercase;
-  letter-spacing: 0.06em;
+  letter-spacing: 0.05em; /* More reaches a PDF as broken words, see tools/README.md. */
   font-size: 0.88rem;
   color: var(--accent);
 }
@@ -62,7 +62,7 @@ h2 {
   text-transform: uppercase;
   font-weight: 500;
   font-size: 0.97rem;
-  letter-spacing: 0.07em;
+  letter-spacing: 0.05em; /* More reaches a PDF as broken words, see tools/README.md. */
   color: var(--accent);
   margin-bottom: 1.3rem;
 }
