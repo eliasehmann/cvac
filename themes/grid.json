@@ -1,0 +1,12 @@
+{
+  "for": "Design and product",
+  "about": "A Swiss grid with numbered sections",
+  "header": "grid",
+  "timeline": "right",
+  "photo": "square",
+  "style": "swiss",
+  "show": {
+    "skills": "tags",
+    "languages": "scale"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "about": "Friendly sans, headings on colored tabs",
+  "color": "#f0532d",
+  "colors": ["#f0532d", "#2f6bff", "#0f9b74", "#7b4dff"],
+  "paper": "#ffffff",
+  "fonts": [
+    {
+      "family": "Plus Jakarta Sans",
+      "file": "@fontsource-variable/plus-jakarta-sans/files/plus-jakarta-sans-latin-wght-normal.woff2",
+      "weight": "200 800"
+    },
+    {
+      "family": "Plus Jakarta Sans",
+      "file": "@fontsource-variable/plus-jakarta-sans/files/plus-jakarta-sans-latin-ext-wght-normal.woff2",
+      "weight": "200 800",
+      "range": "ext"
+    },
+    {
+      "family": "Mrs Saint Delafield",
+      "file": "@fontsource/mrs-saint-delafield/files/mrs-saint-delafield-latin-400-normal.woff2",
+      "weight": "400"
+    }
+  ]
+}

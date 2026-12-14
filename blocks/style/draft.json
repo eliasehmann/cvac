@@ -1,0 +1,46 @@
+{
+  "about": "Condensed technical lettering",
+  "color": "#f0481e",
+  "colors": ["#f0481e", "#1554d1", "#0b8a5f", "#a8740a"],
+  "paper": "#ffffff",
+  "fonts": [
+    {
+      "family": "Barlow Semi Condensed",
+      "file": "@fontsource/barlow-semi-condensed/files/barlow-semi-condensed-latin-300-normal.woff2",
+      "weight": "300"
+    },
+    {
+      "family": "Barlow Semi Condensed",
+      "file": "@fontsource/barlow-semi-condensed/files/barlow-semi-condensed-latin-ext-300-normal.woff2",
+      "weight": "300",
+      "range": "ext"
+    },
+    {
+      "family": "Barlow Semi Condensed",
+      "file": "@fontsource/barlow-semi-condensed/files/barlow-semi-condensed-latin-400-normal.woff2",
+      "weight": "400"
+    },
+    {
+      "family": "Barlow Semi Condensed",
+      "file": "@fontsource/barlow-semi-condensed/files/barlow-semi-condensed-latin-ext-400-normal.woff2",
+      "weight": "400",
+      "range": "ext"
+    },
+    {
+      "family": "Barlow Semi Condensed",
+      "file": "@fontsource/barlow-semi-condensed/files/barlow-semi-condensed-latin-600-normal.woff2",
+      "weight": "600"
+    },
+    {
+      "family": "Barlow Semi Condensed",
+      "file": "@fontsource/barlow-semi-condensed/files/barlow-semi-condensed-latin-ext-600-normal.woff2",
+      "weight": "600",
+      "range": "ext"
+    },
+    {
+      "family": "Mrs Saint Delafield",
+      "file": "@fontsource/mrs-saint-delafield/files/mrs-saint-delafield-latin-400-normal.woff2",
+      "weight": "400"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "about": "You are the chip, wired to your skills",
+  "for": "Embedded and security",
+  "header": "circuit",
+  "timeline": "trace",
+  "photo": "rounded",
+  "style": "board",
+  "show": {
+    "skills": "tags",
+    "languages": "scale"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "for": "Law, writing and research",
+  "about": "A centered book page in serif type",
+  "header": "center",
+  "timeline": "right",
+  "photo": "circle",
+  "style": "book",
+  "show": {
+    "skills": "tags",
+    "languages": "scale"
+  }
+}

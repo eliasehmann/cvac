@@ -1,0 +1,82 @@
+# yaml-language-server: $schema=../../schema/cv.schema.json
+cvac: 1
+lang: en
+person:
+  name: Jonas Feldmann
+  headline: Software Engineer, Backend and Platform
+  photo: photo.svg
+  born: |
+    14 June 1996
+    in Bremen
+  address: |
+    12 Sample Street
+    28195 Bremen
+  email: jonas@example.com
+  phone: +49 30 23125 014
+  links:
+    - { label: jonas.example.com, url: https://jonas.example.com }
+  profiles: { github: jonas-example, linkedin: jonas-example }
+  qr: https://jonas.example.com
+  signature: { place: "Bremen, 2 February 2026" }
+  private: [born, address, phone, signature]
+sections:
+  - type: experience
+    items:
+      - title: Software Engineer
+        org: Nordwerk Energie
+        start: 2022-05
+        end: present
+        highlights:
+          - Automated tariff calculation for 340,000 customers. A billing run now takes 25 minutes instead of six hours.
+          - Built a REST API that lets sales, customer service and accounting work from the same contract data.
+          - Introduced automated releases with Docker and GitHub Actions in a team of seven.
+      - title: Working Student, Data Platform
+        org: Lumen Analytics
+        start: 2020-03
+        end: 2022-04
+        highlights:
+          - Migrated 60 nightly reports to PostgreSQL and Python.
+          - Built a dashboard that flags data errors before the monthly report.
+      - title: Retail Assistant
+        org: Markthalle Süd
+        periods:
+          - { start: 2018, end: 2020 }
+          - { start: 2014, end: 2015 }
+        highlights:
+          - Ran stock, checkout and advice on Saturdays with up to 900 customers.
+  - type: education
+    items:
+      - title: Master of Science, Computer Science
+        org: University of Bremen
+        start: 2019-10
+        end: 2022-03
+        summary: Focus on distributed systems. Final grade 1.4.
+      - title: Bachelor of Science, Computer Science
+        org: University of Bremen
+        start: 2015-10
+        end: 2019-09
+      - title: High School Diploma (Abitur)
+        org: Lessing Gymnasium
+        start: 2007-09
+        end: 2015-07
+  - type: languages
+    items:
+      - { name: German, level: native }
+      - { name: English, level: C1 }
+      - { name: Spanish, level: B1 }
+  - type: skills
+    items:
+      - { name: Java, level: 10 }
+      - { name: Spring Boot, level: 9 }
+      - { name: Python, level: 8 }
+      - { name: PostgreSQL, level: 8 }
+      - { name: Docker, level: 7 }
+      - { name: Kubernetes, level: 6 }
+      - { name: Git, level: 9 }
+      - { name: Scrum, level: 9 }
+  - type: interests
+    items:
+      - { name: Music, icon: music }
+      - { name: Photography, icon: camera }
+      - { name: Travel, icon: plane }
+      - { name: Gaming, icon: gamepad-2 }

@@ -1,0 +1,24 @@
+{
+  "about": "Watchmaker precision, geometric and light",
+  "color": "#c8102e",
+  "colors": ["#c8102e", "#1d4ed8", "#0f766e", "#8a6a1f"],
+  "paper": "#ffffff",
+  "fonts": [
+    {
+      "family": "Jost",
+      "file": "@fontsource-variable/jost/files/jost-latin-wght-normal.woff2",
+      "weight": "100 900"
+    },
+    {
+      "family": "Jost",
+      "file": "@fontsource-variable/jost/files/jost-latin-ext-wght-normal.woff2",
+      "weight": "100 900",
+      "range": "ext"
+    },
+    {
+      "family": "Mrs Saint Delafield",
+      "file": "@fontsource/mrs-saint-delafield/files/mrs-saint-delafield-latin-400-normal.woff2",
+      "weight": "400"
+    }
+  ]
+}

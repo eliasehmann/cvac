@@ -1,0 +1,147 @@
+:root {
+  --body: "Barlow Semi Condensed", system-ui, sans-serif;
+  --paper: #fff;
+  --ground: #e4e6e9;
+  --fg: #4a5568;
+  --strong: #141c2c;
+  --muted: #5f6a7c;
+  --line: #cfd5de;
+  --rule: var(--line);
+  --accent: var(--tint);
+  --el: var(--shape);
+  --h1: 4.3rem;
+  --cw: 0.54;
+}
+html {
+  color-scheme: light;
+  font-weight: 400;
+}
+h1 {
+  font-weight: 300;
+  line-height: 0.95;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+.headline {
+  margin-top: 1rem;
+  font-size: 1.35rem;
+  font-weight: 300;
+  color: var(--accent);
+}
+.contact {
+  margin-top: 1.8rem;
+  font-size: 0.88rem;
+  color: var(--strong);
+}
+.contact .icon {
+  font-size: 1.1rem;
+  color: var(--accent);
+}
+.social {
+  color: var(--strong);
+}
+.social .logo {
+  color: var(--accent);
+}
+h2 {
+  font-weight: 300;
+  font-size: 1.65rem;
+  line-height: 1.1;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  margin-bottom: 1.2rem;
+  gap: 0.8rem;
+}
+h2 .icon {
+  order: -1;
+  font-size: 1.4rem;
+  color: var(--accent);
+}
+h2 .icon svg {
+  stroke-width: 1;
+}
+.main h2::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: var(--line);
+}
+.side h2 {
+  font-size: 1.25rem;
+}
+h3 {
+  font-weight: 600;
+  font-size: 1.15rem;
+  line-height: 1.3;
+}
+.org b {
+  font-weight: 400;
+  color: var(--accent);
+}
+.what ul,
+.what p + p {
+  margin-top: 0.3rem;
+}
+.when {
+  color: var(--muted);
+}
+.what > ul:not(.tags) > li::before {
+  width: 0.35rem;
+  height: 1px;
+  border-radius: 0;
+  background: var(--accent);
+  top: 0.75em;
+}
+.bars {
+  gap: 0.75rem;
+}
+.bar {
+  height: 0.5rem;
+  background:
+    linear-gradient(90deg, var(--muted) 1px, transparent 1px) 0 100% / 10% 0.32rem repeat-x,
+    linear-gradient(var(--muted), var(--muted)) 0 100% / 100% 1px no-repeat;
+}
+.bar > span {
+  height: 100%;
+  border-bottom: 2px solid var(--el);
+  border-right: 2px solid var(--el);
+  background: none;
+}
+.side .name {
+  color: var(--strong);
+}
+.note {
+  font-weight: 400;
+  color: var(--muted);
+}
+ul.icons .icon {
+  color: var(--strong);
+  font-size: 1.6rem;
+}
+ul.icons svg {
+  stroke-width: 1;
+}
+.donut circle {
+  stroke-width: 5;
+}
+.steps span {
+  height: 2px;
+}
+.steps .at::after {
+  border-radius: 0;
+  transform: rotate(45deg);
+  width: 7px;
+  height: 7px;
+  top: -2.5px;
+}
+.photo {
+  background: var(--side);
+  color: var(--on-side);
+  font-size: 3rem;
+  font-weight: 300;
+}
+@media print {
+  html {
+    font-size: 9pt;
+  }
+}

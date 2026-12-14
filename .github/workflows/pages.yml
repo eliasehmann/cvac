@@ -1,0 +1,25 @@
+# Publishes the design gallery to GitHub Pages.
+# It runs by hand from the Actions tab. To publish on every push to main as well: Settings > Pages > Source: GitHub Actions,
+# then Settings > Secrets and variables > Actions > Variables: add PAGES with the value "on".
+name: Pages
+on:
+  workflow_dispatch:
+  push: { branches: [main] }
+permissions: { contents: read, pages: write, id-token: write }
+concurrency: { group: pages, cancel-in-progress: true }
+jobs:
+  deploy:
+    if: github.event_name == 'workflow_dispatch' || vars.PAGES == 'on'
+    runs-on: ubuntu-latest
+    environment: { name: github-pages, url: "${{ steps.deploy.outputs.page_url }}" }
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
+        with: { node-version: 24, cache: npm }
+      - run: npm ci
+      - run: npm run build
+      - run: node dist/cli.js gallery example --out site
+      - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5
+        with: { path: site/gallery }
+      - id: deploy
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5

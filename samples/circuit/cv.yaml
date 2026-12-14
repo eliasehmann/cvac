@@ -1,0 +1,60 @@
+# yaml-language-server: $schema=../../schema/cv.schema.json
+cvac: 1
+lang: en
+person:
+  name: Daniel Kaya
+  headline: Embedded Security Engineer
+  photo: photo.svg
+  address: Stuttgart
+  email: daniel@example.com
+  links:
+    - { label: daniel.example.com, url: "https://daniel.example.com" }
+  profiles: { github: daniel-example, linkedin: daniel-example }
+sections:
+  - type: experience
+    items:
+      - title: Embedded Security Engineer
+        org: Neckar Automotive
+        start: 2021-06
+        end: present
+        highlights:
+          - Introduced secure boot for control units in 1.2 million vehicles.
+          - Encrypted and signed over-the-air firmware updates, rolled out without a single failure.
+          - Found and reported vulnerabilities in purchased components.
+      - title: Firmware Developer
+        org: Sensorik Albtal
+        start: 2017-04
+        end: 2021-05
+        highlights:
+          - Wrote real-time firmware for industrial sensors in Rust and halved their power use.
+          - Built automated tests that run on real hardware.
+  - type: education
+    items:
+      - title: "Master of Science, Electrical Engineering"
+        org: University of Stuttgart
+        start: 2014-10
+        end: 2017-03
+      - title: "Bachelor of Science, Electrical Engineering"
+        org: Esslingen University
+        start: 2011-10
+        end: 2014-09
+  - type: skills
+    items:
+      - { name: C, level: 10 }
+      - { name: Rust, level: 9 }
+      - { name: Linux, level: 9 }
+      - { name: Python, level: 8 }
+      - { name: Arduino, level: 8 }
+      - { name: KiCad, level: 7 }
+      - { name: Git, level: 8 }
+      - { name: Docker, level: 6 }
+  - type: languages
+    items:
+      - { name: German, level: native }
+      - { name: Turkish, level: native }
+      - { name: English, level: C1 }
+  - type: interests
+    items:
+      - { name: Soldering, icon: cpu }
+      - { name: Ham radio, icon: radio }
+      - { name: Bouldering, icon: mountain }

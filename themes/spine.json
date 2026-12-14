@@ -1,0 +1,11 @@
+{
+  "for": "Creative work",
+  "about": "Your name runs up the edge like a book's spine",
+  "header": "spine",
+  "timeline": "right",
+  "photo": "circle",
+  "style": "gallery",
+  "show": {
+    "languages": "segments"
+  }
+}

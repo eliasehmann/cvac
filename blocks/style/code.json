@@ -1,0 +1,35 @@
+{
+  "about": "Developer sans with monospace details",
+  "color": "#6847ff",
+  "colors": ["#6847ff", "#0a8f7c", "#e0386b", "#1668e3"],
+  "paper": "#ffffff",
+  "fonts": [
+    {
+      "family": "Geist",
+      "file": "@fontsource-variable/geist/files/geist-latin-wght-normal.woff2",
+      "weight": "100 900"
+    },
+    {
+      "family": "Geist",
+      "file": "@fontsource-variable/geist/files/geist-latin-ext-wght-normal.woff2",
+      "weight": "100 900",
+      "range": "ext"
+    },
+    {
+      "family": "Geist Mono",
+      "file": "@fontsource-variable/geist-mono/files/geist-mono-latin-wght-normal.woff2",
+      "weight": "100 900"
+    },
+    {
+      "family": "Geist Mono",
+      "file": "@fontsource-variable/geist-mono/files/geist-mono-latin-ext-wght-normal.woff2",
+      "weight": "100 900",
+      "range": "ext"
+    },
+    {
+      "family": "Mrs Saint Delafield",
+      "file": "@fontsource/mrs-saint-delafield/files/mrs-saint-delafield-latin-400-normal.woff2",
+      "weight": "400"
+    }
+  ]
+}

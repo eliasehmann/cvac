@@ -1,0 +1,60 @@
+# yaml-language-server: $schema=../../schema/cv.schema.json
+cvac: 1
+lang: en
+person:
+  name: Martin Achterberg
+  headline: Architect, Housing and Renovation
+  photo: photo.svg
+  born: 12 March 1974, Cologne
+  address: Leipzig
+  email: martin@example.com
+  links:
+    - { label: achterberg.example.com, url: https://achterberg.example.com }
+  profiles: { linkedin: achterberg-example, xing: achterberg-example }
+sections:
+  - type: experience
+    items:
+      - title: Partner and Project Lead
+        org: Achterberg Lorenz
+        start: 2014-01
+        end: present
+        highlights:
+          - Turned the North Cotton Mill into 86 apartments, 11,200 m², finished on budget.
+          - Designed and built the Grimma timber school in 14 months.
+      - title: Project Architect
+        org: Büro Sandvoss
+        start: 2006-04
+        end: 2013-12
+        highlights:
+          - Detailed design for four residential districts with 310 units in total.
+          - Introduced BIM in an office of 22 people.
+      - title: Architect
+        org: Atelier Rhein
+        start: 2001-09
+        end: 2006-03
+        highlights:
+          - Competitions and design, with two first prizes for schools.
+  - type: education
+    items:
+      - title: Diploma in Architecture (Dipl.-Ing.)
+        org: RWTH Aachen University
+        start: 1995-10
+        end: 2001-07
+  - type: skills
+    items:
+      - { name: ArchiCAD, level: 10 }
+      - { name: Revit, level: 8 }
+      - { name: Cost planning, level: 9 }
+      - { name: Site management, level: 9 }
+      - { name: Timber building, level: 8 }
+  - type: languages
+    items:
+      - { name: German, level: native }
+      - { name: English, level: B2 }
+      - { name: Dutch, level: B2 }
+  - type: shares
+    items:
+      - { name: Building site, share: 40 }
+      - { name: Design, share: 30 }
+      - { name: Costs, share: 20 }
+      - { name: Competitions, share: 10 }

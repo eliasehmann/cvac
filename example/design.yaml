@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../schema/design.schema.json
+cvac: 1
+theme: slate # slate, ledger, grid, folio, spine, tab, branch, midnight, aperture, plan, arc, cosmos, circuit, skyline, dial, contour
+
+# Mix your own by replacing parts of the design:
+# header: band         # side, top, center, grid, band, glow, portrait, circle, sheet, spine, cosmos, circuit, skyline, dial, contour
+# timeline: graph      # divider, dots, right, years, graph, ruler, trace, leader
+# photo: heptagon      # circle, rounded, square, heptagon
+# style: code          # classic, code, night, thin, draft, soft, lunar, board, fine, air, index, swiss, book, gallery, binder
+# color: "#33475b"
+
+side: [languages, skills, interests]
+# show: { skills: radar }
+page: { fit: 1 } # tighten the PDF until it fits one page

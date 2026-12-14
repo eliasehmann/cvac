@@ -1,0 +1,24 @@
+{
+  "about": "Dark page with glowing accents",
+  "color": "#4fe3cf",
+  "colors": ["#4fe3cf", "#8fa2ff", "#ffb454", "#ff7ab8"],
+  "paper": "#090c15",
+  "fonts": [
+    {
+      "family": "Outfit",
+      "file": "@fontsource-variable/outfit/files/outfit-latin-wght-normal.woff2",
+      "weight": "100 900"
+    },
+    {
+      "family": "Outfit",
+      "file": "@fontsource-variable/outfit/files/outfit-latin-ext-wght-normal.woff2",
+      "weight": "100 900",
+      "range": "ext"
+    },
+    {
+      "family": "Mrs Saint Delafield",
+      "file": "@fontsource/mrs-saint-delafield/files/mrs-saint-delafield-latin-400-normal.woff2",
+      "weight": "400"
+    }
+  ]
+}

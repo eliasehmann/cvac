@@ -1,0 +1,38 @@
+cvac: 1
+theme: slate
+header: top
+side:
+  [
+    skills-bars,
+    skills-segments,
+    skills-dots,
+    skills-rings,
+    skills-radar,
+    skills-orbit,
+    skills-logos,
+    skills-cloud,
+    skills-tags,
+    languages-scale,
+    sliders,
+    shares-donut,
+    interests-icons,
+    certificates-rows,
+    stats,
+    repositories,
+    quote,
+  ]
+show:
+  skills-bars: bars
+  skills-segments: segments
+  skills-dots: dots
+  skills-rings: rings
+  skills-radar: radar
+  skills-orbit: orbit
+  skills-logos: logos
+  skills-cloud: cloud
+  skills-tags: tags
+  languages-scale: scale
+  shares-donut: donut
+  interests-icons: icons
+  certificates-rows: rows
+css: page.css

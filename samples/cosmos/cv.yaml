@@ -1,0 +1,64 @@
+# yaml-language-server: $schema=../../schema/cv.schema.json
+cvac: 1
+lang: en
+person:
+  name: Sofia Marin
+  headline: Data Scientist
+  photo: photo.svg
+  address: Berlin
+  email: sofia@example.com
+  links:
+    - { label: sofia.example.com, url: "https://sofia.example.com" }
+  profiles: { github: sofia-example, linkedin: sofia-example, kaggle: sofia-example }
+sections:
+  - type: experience
+    items:
+      - title: Senior Data Scientist
+        org: Nordlicht Energie
+        start: 2022-03
+        end: present
+        highlights:
+          - Built a forecast for wind farms that cut the mean error by 31%.
+          - Models run automatically for 420 turbines, from training to monitoring.
+          - Led a team of three analysts.
+      - title: Data Scientist
+        org: Medikon Analytics
+        start: 2019-01
+        end: 2022-02
+        highlights:
+          - Took an X-ray image recognition model built with PyTorch through regulatory approval.
+          - Moved the data pipeline to Spark, cutting run time from nine hours to 40 minutes.
+  - type: education
+    items:
+      - title: "Master of Science, Statistics"
+        org: Humboldt University of Berlin
+        start: 2016-10
+        end: 2018-12
+      - title: "Bachelor of Science, Mathematics"
+        org: Leipzig University
+        start: 2013-10
+        end: 2016-09
+  - type: skills
+    items:
+      - { name: Python, level: 10 }
+      - { name: PyTorch, level: 9 }
+      - { name: SQL, level: 9 }
+      - { name: Pandas, level: 10 }
+      - { name: Apache Spark, level: 7 }
+      - { name: Docker, level: 7 }
+      - { name: TensorFlow, level: 6 }
+      - { name: R, level: 8 }
+      - { name: Jupyter, level: 9 }
+      - { name: PostgreSQL, level: 7 }
+      - { name: Git, level: 8 }
+      - { name: dbt, level: 6 }
+  - type: languages
+    items:
+      - { name: German, level: C2 }
+      - { name: Spanish, level: native }
+      - { name: English, level: C1 }
+  - type: interests
+    items:
+      - { name: Astronomy, icon: telescope }
+      - { name: Chess, icon: crown }
+      - { name: Diving, icon: waves }

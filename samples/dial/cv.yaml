@@ -1,0 +1,59 @@
+# yaml-language-server: $schema=../../schema/cv.schema.json
+cvac: 1
+lang: en
+person:
+  name: Viktor Hansen
+  headline: IT Consultant and CTO
+  photo: photo.svg
+  address: Frankfurt
+  email: viktor@example.com
+  links:
+    - { label: viktor.example.com, url: "https://viktor.example.com" }
+  profiles: { linkedin: viktor-example, xing: viktor-example }
+sections:
+  - type: experience
+    items:
+      - title: CTO
+        org: Kontor Digital
+        start: 2020-01
+        end: present
+        highlights:
+          - Responsible for technology and 45 people, while revenue tripled.
+          - Replaced legacy systems in 18 months and cut running costs by 38%.
+      - title: IT Consultant
+        org: Brückner Partner
+        start: 2013-05
+        end: 2019-12
+        highlights:
+          - Developed cloud strategies for six banks and insurers.
+          - Led a program with 70 people and a budget of 12 million euros.
+      - title: Software Developer
+        org: Datenhaus Main
+        start: 2008-10
+        end: 2013-04
+        highlights:
+          - Helped build a trading system in Java.
+  - type: education
+    items:
+      - title: "Diploma, Business Informatics"
+        org: University of Mannheim
+        start: 2003-10
+        end: 2008-09
+  - type: skills
+    items:
+      - { name: Strategy, level: 10 }
+      - { name: Cloud, level: 9 }
+      - { name: Architecture, level: 9 }
+      - { name: Leadership, level: 9 }
+      - { name: Budget, level: 8 }
+      - { name: Java, level: 6 }
+  - type: languages
+    items:
+      - { name: German, level: native }
+      - { name: English, level: C2 }
+      - { name: Norwegian, level: B2 }
+  - type: interests
+    items:
+      - { name: Watches, icon: watch }
+      - { name: Sailing, icon: sailboat }
+      - { name: Running, icon: timer }

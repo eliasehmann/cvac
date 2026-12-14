@@ -1,0 +1,129 @@
+/* A book page: one serif, an italic name, small capitals for headings, warm paper. */
+:root {
+  --body: "Newsreader", Georgia, serif;
+  --paper: #fffdf8;
+  --ground: #ebe7de;
+  --fg: #3b3833;
+  --strong: #1c1a17;
+  --muted: #6f6a61;
+  --line: #e4ded2;
+  --rule: #b9b1a3;
+  --accent: var(--tint);
+  --el: var(--shape);
+  --h1: 3.6rem;
+  --cw: 0.95;
+}
+html {
+  color-scheme: light;
+  font-weight: 400;
+  font-optical-sizing: auto;
+}
+@media screen {
+  html {
+    font-size: 17px;
+  }
+}
+h1 {
+  font-style: italic;
+  font-weight: 400;
+  line-height: 1.05;
+  letter-spacing: -0.01em;
+}
+.headline {
+  margin-top: 0.6rem;
+  /* Real capitals, at the size Chromium would draw small caps. Newsreader has no small caps, and the ones Chromium makes up reach a PDF as single letters. */
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  font-size: 0.88rem;
+  color: var(--accent);
+}
+.contact,
+.social {
+  margin-top: 1rem;
+  font-size: 0.92rem;
+  color: var(--fg);
+  gap: 0.3rem 1.6rem;
+}
+.social {
+  margin-top: 0.3rem;
+}
+.contact .icon {
+  display: none;
+}
+.contact > div {
+  gap: 0;
+}
+.social .logo {
+  color: var(--muted);
+}
+h2 {
+  justify-content: center;
+  gap: 1rem;
+  text-transform: uppercase;
+  font-weight: 500;
+  font-size: 0.97rem;
+  letter-spacing: 0.07em;
+  color: var(--accent);
+  margin-bottom: 1.3rem;
+}
+h2::before,
+h2::after {
+  content: "";
+  width: 2.5rem;
+  height: 1px;
+  background: var(--rule);
+}
+h2::after {
+  order: 3;
+}
+h2 .icon {
+  display: none;
+}
+h3 {
+  font-weight: 600;
+  font-size: 1.08rem;
+}
+.when {
+  font-style: italic;
+  color: var(--muted);
+}
+.org {
+  font-style: italic;
+}
+.org b {
+  font-weight: 400;
+}
+.what ul,
+.what p {
+  margin-top: 0.25rem;
+}
+.what > ul:not(.tags) > li::before {
+  content: "–";
+  background: none;
+  width: auto;
+  height: auto;
+  top: 0;
+  color: var(--accent);
+}
+ul.tags {
+  gap: 0.2rem 1.1rem;
+}
+ul.tags li {
+  border: 0;
+  padding: 0;
+  font-size: 1rem;
+}
+ul.tags li::before {
+  content: "·";
+  margin-right: 0.4rem;
+  color: var(--accent);
+}
+.photo {
+  background: var(--line);
+  color: var(--muted);
+  font-size: 2.4rem;
+  font-style: italic;
+}
+.photo img {
+  filter: sepia(0.25) grayscale(0.4);
+}

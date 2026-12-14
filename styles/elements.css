@@ -1,0 +1,356 @@
+.logo {
+  display: inline-flex;
+  flex: none;
+}
+.logo svg {
+  width: 1em;
+  height: 1em;
+  fill: currentColor;
+}
+.initials {
+  font-weight: 600;
+  font-size: 0.72em;
+  letter-spacing: -0.02em;
+}
+.social {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.5rem;
+  margin-top: 1rem;
+  font-size: 0.86rem;
+}
+.social li {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.social .logo {
+  font-size: 1.05rem;
+}
+.segments,
+.scale {
+  display: grid;
+  gap: 1rem;
+}
+.segments li,
+.scale li {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 0.35rem 0.75rem;
+  align-items: baseline;
+  break-inside: avoid;
+}
+.seg-row,
+.steps {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: repeat(10, 1fr);
+  gap: 3px;
+}
+.seg-row span {
+  height: 0.5rem;
+  background: var(--soft);
+}
+.seg-row .on {
+  background: var(--el);
+}
+.steps {
+  grid-template-columns: repeat(6, 1fr);
+  gap: 2px;
+}
+.steps span {
+  height: 3px;
+  background: var(--soft);
+  position: relative;
+}
+.steps .on {
+  background: var(--el);
+}
+.steps .at::after {
+  content: "";
+  position: absolute;
+  right: -3px;
+  top: -3px;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--el);
+}
+.radar {
+  display: block;
+  width: 100%;
+  overflow: visible;
+}
+.radar .web {
+  fill: none;
+  stroke: var(--soft);
+  stroke-width: 0.7;
+}
+.radar .area {
+  fill: color-mix(in srgb, var(--el) 22%, transparent);
+  stroke: var(--el);
+  stroke-width: 1.4;
+  stroke-linejoin: round;
+}
+.radar .dot {
+  fill: var(--el);
+}
+.radar text {
+  font-size: 10.5px;
+  font-weight: 500;
+  fill: currentColor;
+}
+.orbit {
+  position: relative;
+  width: 100%;
+  max-width: 19rem;
+  aspect-ratio: 1;
+  margin-inline: auto;
+  break-inside: avoid;
+  background: radial-gradient(circle, color-mix(in srgb, var(--el) 16%, transparent), transparent 45%);
+}
+.orbit::before,
+.orbit::after {
+  content: "";
+  position: absolute;
+  inset: 25%;
+  border: 1px solid var(--soft);
+  border-radius: 50%;
+}
+.orbit::after {
+  inset: 8%;
+}
+.orbit li {
+  position: absolute;
+  z-index: 1;
+  width: 3.8rem;
+  margin-left: -1.9rem;
+  margin-top: -1.05rem;
+  display: grid;
+  justify-items: center;
+  gap: 0.1rem;
+  font-size: 0.64rem;
+  line-height: 1.2;
+  text-align: center;
+}
+.chip {
+  display: grid;
+  place-items: center;
+  width: 2.1rem;
+  height: 2.1rem;
+  border-radius: 50%;
+  background: var(--chip, var(--paper));
+  border: 1px solid var(--soft);
+  font-size: 1.05rem;
+  color: var(--el);
+}
+.orbit .core {
+  margin-top: -1.5rem;
+}
+.orbit .core .chip {
+  width: 3rem;
+  height: 3rem;
+  font-size: 1.6rem;
+  background: var(--el);
+  border: 0;
+  color: var(--paper);
+}
+.logos {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(3.6rem, 1fr));
+  gap: 1.1rem 0.4rem;
+}
+.logos li {
+  display: grid;
+  justify-items: center;
+  gap: 0.45rem;
+  font-size: 0.72rem;
+  text-align: center;
+  line-height: 1.2;
+  break-inside: avoid;
+}
+.logos .logo,
+.logos .icon,
+.logos .initials {
+  font-size: 1.65rem;
+  height: 1.65rem;
+  color: var(--el);
+}
+.logos .initials {
+  font-size: 1.1rem;
+  line-height: 1.65rem;
+}
+.cloud {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.1rem 0.7rem;
+  line-height: 1.15;
+}
+.cloud li {
+  font-size: calc(0.75rem + 1.35rem * var(--w) * var(--w));
+}
+.cloud .name {
+  font-weight: inherit !important;
+}
+.stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(5.5rem, 1fr));
+  gap: 1.2rem 1.5rem;
+}
+.stats li {
+  break-inside: avoid;
+  line-height: 1.35;
+  font-size: 0.85rem;
+}
+.stats b {
+  display: block;
+  font-weight: 200;
+  font-size: 2.7rem;
+  line-height: 1.1;
+  letter-spacing: -0.045em;
+  color: var(--el);
+  white-space: nowrap;
+}
+.repos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 11.5rem), 1fr));
+  gap: 0.75rem;
+}
+.repos li {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  border: 1px solid var(--soft);
+  border-radius: 0.6rem;
+  padding: 0.9rem 1rem;
+  break-inside: avoid;
+  font-size: 0.88rem;
+  line-height: 1.45;
+}
+.repos h3 {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 1rem;
+}
+.repos .meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.2rem 0.9rem;
+  margin-top: auto;
+  padding-top: 0.2rem;
+  font-size: 0.78rem;
+}
+.repos .meta span {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+.lang {
+  width: 0.65rem;
+  height: 0.65rem;
+  border-radius: 50%;
+}
+.donut {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: center;
+  gap: 1.1rem;
+  break-inside: avoid;
+}
+.donut svg {
+  width: 5.6rem;
+  fill: none;
+  stroke-width: 6;
+}
+.donut circle {
+  stroke: color-mix(in srgb, var(--el) var(--m), transparent);
+}
+.donut ul {
+  display: grid;
+  gap: 0.2rem;
+  font-size: 0.85rem;
+}
+.donut li {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: 0.5rem;
+  align-items: baseline;
+}
+.donut .key {
+  width: 0.6rem;
+  height: 0.6rem;
+  border-radius: 50%;
+  background: color-mix(in srgb, var(--el) var(--m), transparent);
+}
+.sliders {
+  display: grid;
+  gap: 1rem;
+}
+.sliders li {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 0.5rem;
+  font-size: 0.86rem;
+  break-inside: avoid;
+}
+.rail {
+  grid-column: 1 / -1;
+  position: relative;
+  height: 1px;
+  background: var(--soft);
+  margin: 0.2rem 0.4rem;
+}
+.rail span {
+  position: absolute;
+  top: 50%;
+  width: 0.8rem;
+  height: 0.8rem;
+  border-radius: 50%;
+  background: var(--el);
+  transform: translate(-50%, -50%);
+}
+.quote {
+  margin: 0;
+  break-inside: avoid;
+}
+.quote blockquote {
+  margin: 0;
+  font-size: 1.5rem;
+  line-height: 1.35;
+  font-weight: 300;
+  letter-spacing: -0.015em;
+  color: var(--strong);
+  text-wrap: balance;
+}
+.quote figcaption {
+  margin-top: 0.7rem;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+.qr {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  break-inside: avoid;
+  font-size: 0.8rem;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+.qr svg {
+  width: 5.2rem;
+  height: 5.2rem;
+  flex: none;
+  background: #fff;
+  border-radius: 0.3rem;
+}
+.side .sec:has(> .quote) h2,
+.main .sec:has(> .quote) h2 {
+  display: none;
+}
+@media screen and (max-width: 47.99rem) {
+  .qr {
+    display: none;
+  }
+}

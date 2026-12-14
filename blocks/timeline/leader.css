@@ -1,0 +1,23 @@
+/* Each entry starts with one line, like a table of contents: the title, a dotted leader, the dates. */
+.main .when {
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+@media (min-width: 60rem), print {
+  /* Floating keeps the dates at the end of the title line. The title is a flex box, so it stops at the dates. */
+  .main .when {
+    float: right;
+    margin-left: 0.5rem;
+    text-align: right;
+  }
+  .main .entry h3 {
+    display: flex;
+    align-items: baseline;
+  }
+  .main .entry h3::after {
+    content: "";
+    flex: 1 0 1.5rem;
+    margin: 0 0 0.3em 0.5rem;
+    border-bottom: 1.5px dotted var(--rule);
+  }
+}

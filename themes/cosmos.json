@@ -1,0 +1,12 @@
+{
+  "about": "Your skills orbit you like planets",
+  "for": "Data and AI",
+  "header": "cosmos",
+  "timeline": "dots",
+  "photo": "circle",
+  "style": "lunar",
+  "show": {
+    "skills": "tags",
+    "languages": "segments"
+  }
+}

@@ -1,0 +1,46 @@
+name: CI
+on:
+  push: { branches: [main] }
+  pull_request:
+permissions: { contents: read }
+jobs:
+  verify:
+    name: verify (Node ${{ matrix.node }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        # The oldest Node cvac supports, the current LTS and the newest.
+        node: ["22.18", "24", "26"]
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
+        with: { node-version: "${{ matrix.node }}", cache: npm }
+      - run: npm ci
+      # cvac's own playwright-core picks the Chromium, as "npx cvac setup" does for users.
+      - run: npx playwright-core install --with-deps chromium
+      # CI is set here, so tests that can't run fail instead of being skipped.
+      - run: npm run verify
+      - name: The package holds what it needs, and nothing else
+        run: |
+          npm pack --dry-run --json --ignore-scripts > pack.json
+          node -e '
+            const files = require("./pack.json")[0].files.map(f => f.path);
+            const need = ["dist/cli.js", "dist/editor.js", "styles/editor.css", "schema/cv.schema.json", "themes/slate.json", "example/cv.yaml"];
+            const missing = need.filter(f => !files.includes(f));
+            const extra = files.filter(f => /^(src|test|scripts|docs|tools)\//.test(f));
+            if (missing.length || extra.length) { console.error({ missing, extra }); process.exit(1); }
+            console.log(files.length + " files");
+          '
+
+  docker:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      - run: docker build -t cvac .
+      # The image's Chromium comes from Debian, not from playwright-core. Printing a real PDF shows they still work together.
+      - name: The image prints a PDF
+        run: |
+          mkdir out && chmod 777 out
+          docker run --rm -v "$PWD/example:/cv:ro" -v "$PWD/out:/out" cvac pdf /cv --out /out --offline
+          test -s out/cv.pdf

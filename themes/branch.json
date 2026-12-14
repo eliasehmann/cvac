@@ -1,0 +1,12 @@
+{
+  "for": "Software",
+  "about": "Your career as a Git graph",
+  "header": "band",
+  "timeline": "graph",
+  "photo": "circle",
+  "style": "code",
+  "show": {
+    "skills": "logos",
+    "languages": "scale"
+  }
+}

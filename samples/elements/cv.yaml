@@ -1,0 +1,156 @@
+cvac: 1
+person:
+  name: Elements
+  headline: Every way to draw a section. Choose one in design.yaml under "show".
+sections:
+  - type: skills
+    id: skills-bars
+    title: "skills: bars"
+    items:
+      [
+        { name: TypeScript, level: 9 },
+        { name: React, level: 10 },
+        { name: Go, level: 8 },
+        { name: Docker, level: 7 },
+        { name: Python, level: 6 },
+        { name: Kubernetes, level: 5 },
+        { name: PostgreSQL, level: 8 },
+      ]
+  - type: skills
+    id: skills-segments
+    title: "skills: segments"
+    items:
+      [
+        { name: TypeScript, level: 9 },
+        { name: React, level: 10 },
+        { name: Go, level: 8 },
+        { name: Docker, level: 7 },
+        { name: Python, level: 6 },
+        { name: Kubernetes, level: 5 },
+        { name: PostgreSQL, level: 8 },
+      ]
+  - type: skills
+    id: skills-dots
+    title: "skills: dots"
+    items:
+      [
+        { name: TypeScript, level: 9 },
+        { name: React, level: 10 },
+        { name: Go, level: 8 },
+        { name: Docker, level: 7 },
+        { name: Python, level: 6 },
+        { name: Kubernetes, level: 5 },
+        { name: PostgreSQL, level: 8 },
+      ]
+  - type: skills
+    id: skills-rings
+    title: "skills: rings"
+    items:
+      [
+        { name: TypeScript, level: 9 },
+        { name: React, level: 10 },
+        { name: Go, level: 8 },
+        { name: Docker, level: 7 },
+        { name: Python, level: 6 },
+        { name: Kubernetes, level: 5 },
+        { name: PostgreSQL, level: 8 },
+      ]
+  - type: skills
+    id: skills-radar
+    title: "skills: radar"
+    items:
+      [
+        { name: TypeScript, level: 9 },
+        { name: React, level: 10 },
+        { name: Go, level: 8 },
+        { name: Docker, level: 7 },
+        { name: Python, level: 6 },
+        { name: Kubernetes, level: 5 },
+        { name: PostgreSQL, level: 8 },
+      ]
+  - type: skills
+    id: skills-orbit
+    title: "skills: orbit"
+    items:
+      [
+        { name: TypeScript, level: 9 },
+        { name: React, level: 10 },
+        { name: Go, level: 8 },
+        { name: Docker, level: 7 },
+        { name: Python, level: 6 },
+        { name: Kubernetes, level: 5 },
+        { name: PostgreSQL, level: 8 },
+      ]
+  - type: skills
+    id: skills-logos
+    title: "skills: logos"
+    items:
+      [
+        { name: TypeScript, level: 9 },
+        { name: React, level: 10 },
+        { name: Go, level: 8 },
+        { name: Docker, level: 7 },
+        { name: Python, level: 6 },
+        { name: Kubernetes, level: 5 },
+        { name: PostgreSQL, level: 8 },
+      ]
+  - type: skills
+    id: skills-cloud
+    title: "skills: cloud"
+    items:
+      [
+        { name: TypeScript, level: 9 },
+        { name: React, level: 10 },
+        { name: Go, level: 8 },
+        { name: Docker, level: 7 },
+        { name: Python, level: 6 },
+        { name: Kubernetes, level: 5 },
+        { name: PostgreSQL, level: 8 },
+      ]
+  - type: skills
+    id: skills-tags
+    title: "skills: tags"
+    items:
+      [
+        { name: TypeScript, level: 9 },
+        { name: React, level: 10 },
+        { name: Go, level: 8 },
+        { name: Docker, level: 7 },
+        { name: Python, level: 6 },
+        { name: Kubernetes, level: 5 },
+        { name: PostgreSQL, level: 8 },
+      ]
+  - type: languages
+    id: languages-scale
+    title: "languages: scale"
+    items: [{ name: German, level: native }, { name: English, level: C1 }, { name: Spanish, level: B1 }]
+  - type: sliders
+    id: sliders
+    title: "sliders"
+    items: [{ left: Data, right: Intuition, value: 3 }, { left: Plan, right: Experiment, value: 7 }]
+  - type: shares
+    id: shares-donut
+    title: "shares: donut"
+    items: [{ name: Code, share: 50 }, { name: Review, share: 25 }, { name: Meetings, share: 15 }, { name: Coffee, share: 10 }]
+  - type: interests
+    id: interests-icons
+    title: "interests: icons"
+    items: [{ name: Music, icon: music }, { name: Photos, icon: camera }, { name: Travel, icon: plane }, { name: Games, icon: gamepad-2 }]
+  - type: certificates
+    id: certificates-rows
+    title: "certificates: rows"
+    items: [{ title: Certified Kubernetes Administrator, org: CNCF, date: 2024 }, { title: AWS Solutions Architect, date: 2023 }]
+  - type: stats
+    id: stats
+    title: "stats"
+    items: [{ value: 12k, label: deployments }, { value: 99.9%, label: uptime }]
+  - type: repositories
+    id: repositories
+    title: "repositories"
+    items:
+      [{ name: your/repository, summary: The description from GitHub, language: Go, stars: 1280, forks: 64, url: "https://example.com" }]
+  - type: quote
+    id: quote
+    title: "quote"
+    text: One sentence *someone else* said about you.
+    by: Their name and role

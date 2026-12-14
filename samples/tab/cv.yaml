@@ -1,0 +1,70 @@
+# yaml-language-server: $schema=../../schema/cv.schema.json
+cvac: 1
+lang: en
+person:
+  name: Ben Okafor
+  headline: Computer Science Student, looking for a software internship
+  photo: photo.svg
+  address: Manchester
+  email: ben@example.com
+  links:
+    - { label: ben.example.com, url: https://ben.example.com }
+  profiles: { github: ben-example, linkedin: ben-example }
+sections:
+  - type: education
+    items:
+      - title: Bachelor of Science, Computer Science
+        org: University of Manchester
+        start: 2023-09
+        end: present
+        summary: Expected first-class honours. Modules in algorithms, databases and machine learning.
+      - title: A Levels in Maths, Physics and Computer Science
+        org: Didsbury Sixth Form
+        start: 2021-09
+        end: 2023-07
+        summary: Grades A*, A*, A.
+  - type: projects
+    items:
+      - title: Bus Buddy
+        start: 2024-10
+        end: 2025-03
+        url: https://ben.example.com/bus-buddy
+        summary: An app that tells students when to leave for the bus, used by 1,200 people on campus.
+        tags: [Kotlin, Firebase]
+      - title: Study group finder
+        start: 2024-02
+        end: 2024-05
+        summary: A web app that matches students by module and free time. Built with three classmates in a hackathon, and won second place.
+        tags: [TypeScript, React]
+  - type: experience
+    items:
+      - title: Software Engineering Intern
+        org: Northern Rail Data
+        start: 2025-06
+        end: 2025-09
+        highlights:
+          - Built a dashboard that shows train delays by station, now used by the operations team every morning.
+      - title: Maths Tutor
+        org: Self-employed
+        start: 2022-01
+        end: present
+        highlights:
+          - Tutor six secondary school students a week. All passed their exams.
+  - type: skills
+    items:
+      - { name: Python }
+      - { name: Java }
+      - { name: Kotlin }
+      - { name: TypeScript }
+      - { name: SQL }
+      - { name: Git }
+  - type: languages
+    items:
+      - { name: English, level: native }
+      - { name: Yoruba, level: B2 }
+      - { name: French, level: A2 }
+  - type: interests
+    items:
+      - { name: Football, icon: trophy }
+      - { name: Chess, icon: crown }
+      - { name: Cooking, icon: chef-hat }

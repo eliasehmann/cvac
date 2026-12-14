@@ -1,0 +1,11 @@
+name: An idea
+description: A field, a section type, a design, a language or anything else cvac should have.
+labels: [idea]
+body:
+  - type: textarea
+    id: need
+    attributes: { label: What you need it for }
+    validations: { required: true }
+  - type: textarea
+    id: how
+    attributes: { label: How it could look in cv.yaml or design.yaml, render: yaml }

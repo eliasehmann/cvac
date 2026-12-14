@@ -1,0 +1,64 @@
+.photo {
+  border-radius: 50% !important;
+  box-shadow:
+    0 0 0 1px var(--shape),
+    0 0 2.5rem color-mix(in srgb, var(--shape) 45%, transparent);
+}
+.photo img {
+  clip-path: none !important;
+  border-radius: 50% !important;
+}
+.photo::before,
+.photo::after {
+  display: none !important;
+}
+.sun-a {
+  stop-color: var(--shape);
+  stop-opacity: 0.5;
+}
+.sun-b {
+  stop-color: var(--shape);
+  stop-opacity: 0.16;
+}
+.sun-c {
+  stop-color: var(--shape);
+  stop-opacity: 0;
+}
+.star {
+  fill: var(--strong);
+}
+.ring-line {
+  fill: none;
+  stroke: color-mix(in srgb, var(--strong) 20%, transparent);
+  stroke-width: 0.2;
+}
+.planet {
+  fill: var(--paper);
+  stroke: var(--shape);
+  stroke-width: 0.3;
+}
+.art .logo-path,
+.art .letters {
+  fill: var(--shape);
+}
+.art .label {
+  color: var(--strong);
+}
+@media (min-width: 60rem), print {
+  .sheet {
+    --ah: 112;
+    --px: 148;
+    --py: 52;
+    --pd: 46;
+    --h1w: calc(68 * var(--u));
+  }
+  .head {
+    max-width: calc(76 * var(--u));
+  }
+  .contact,
+  .social {
+    flex-direction: column;
+    gap: 0.5rem;
+    align-items: start;
+  }
+}

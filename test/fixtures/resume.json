@@ -1,0 +1,52 @@
+{
+  "basics": {
+    "name": "Mira Example",
+    "label": "Data Engineer",
+    "email": "mira@example.com",
+    "phone": "0157 000000",
+    "url": "https://mira.example.com",
+    "summary": "I build data pipelines that people trust.",
+    "location": { "address": "1 Example Road", "postalCode": "10115", "city": "Berlin", "countryCode": "DE" },
+    "profiles": [
+      { "network": "GitHub", "username": "mira-example", "url": "https://github.com/mira-example" },
+      { "network": "Twitter", "username": "mira" },
+      { "network": "Some Forum", "url": "https://forum.example.com/u/mira" }
+    ]
+  },
+  "work": [
+    {
+      "name": "Example Analytics",
+      "position": "Data Engineer",
+      "url": "example.com",
+      "startDate": "2021-03-01",
+      "summary": "Owned the warehouse.",
+      "highlights": ["Cut nightly load time by half"]
+    },
+    { "name": "Old Corp", "position": "Analyst", "startDate": "2018", "endDate": "2021-02-28" }
+  ],
+  "volunteer": [{ "organization": "Code Club", "position": "Mentor", "startDate": "2019-01" }],
+  "education": [
+    {
+      "institution": "Example University",
+      "area": "Computer Science",
+      "studyType": "MSc",
+      "startDate": "2016",
+      "endDate": "2018",
+      "score": "1.3"
+    }
+  ],
+  "awards": [{ "title": "Best Paper", "date": "2017-06-01", "awarder": "Example Conference" }],
+  "certificates": [{ "name": "Cloud Data Engineer", "issuer": "Example Cloud", "date": "2022-01-15" }],
+  "publications": [{ "name": "Fast Joins", "publisher": "Example Journal", "releaseDate": "2018-02" }],
+  "skills": [{ "name": "Python", "level": "Master", "keywords": ["pandas", "Airflow"] }, { "name": "SQL" }],
+  "languages": [
+    { "language": "German", "fluency": "Native speaker" },
+    { "language": "English", "fluency": "Full professional proficiency" },
+    { "language": "Klingon", "fluency": "Some" }
+  ],
+  "interests": [{ "name": "Climbing" }],
+  "references": [{ "name": "Someone", "reference": "Great." }],
+  "projects": [
+    { "name": "pipekit", "description": "A small pipeline library.", "startDate": "2020", "url": "https://github.com/mira-example/pipekit" }
+  ]
+}

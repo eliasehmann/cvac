@@ -1,0 +1,59 @@
+# yaml-language-server: $schema=../../schema/cv.schema.json
+cvac: 1
+lang: en
+person:
+  name: Elif Arslan
+  headline: Illustrator and Animator
+  photo: photo.svg
+  address: Istanbul
+  email: elif@example.com
+  links:
+    - { label: elif.example.com, url: https://elif.example.com }
+  profiles: { behance: elif-example, instagram: elif.example, youtube: elif-example }
+sections:
+  - type: experience
+    items:
+      - title: Lead Illustrator
+        org: Kuşbakışı Studio
+        start: 2021-01
+        end: present
+        highlights:
+          - Art directed an animated series for children, 26 episodes broadcast in eight countries.
+          - Drew the characters and taught them to a team of nine animators.
+      - title: Freelance Illustrator
+        start: 2016-06
+        end: 2020-12
+        highlights:
+          - Illustrated eleven picture books and the covers of thirty novels.
+          - Made editorial drawings for magazines in Istanbul, London and Berlin.
+      - title: Junior Animator
+        org: Pera Motion
+        start: 2014-09
+        end: 2016-05
+  - type: education
+    items:
+      - title: Bachelor of Fine Arts, Animation
+        org: Mimar Sinan Fine Arts University
+        start: 2010-09
+        end: 2014-06
+  - type: list
+    title: Awards
+    items:
+      - { name: "Best Animated Series for Children, 2024" }
+      - { name: "Picture Book of the Year, 2019" }
+  - type: skills
+    items:
+      - { name: Illustration, level: 10 }
+      - { name: Character design, level: 10 }
+      - { name: Procreate, level: 9 }
+      - { name: After Effects, level: 8 }
+      - { name: Toon Boom, level: 8 }
+  - type: languages
+    items:
+      - { name: Turkish, level: native }
+      - { name: English, level: C1 }
+  - type: interests
+    items:
+      - { name: Printmaking, icon: layers }
+      - { name: Hiking, icon: mountain }
+      - { name: Cats, icon: cat }

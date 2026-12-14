@@ -1,0 +1,37 @@
+{
+  "about": "A serif book page with small capitals",
+  "color": "#7a2a2a",
+  "colors": ["#7a2a2a", "#1f3a5f", "#2f4a32", "#3a3a3a"],
+  "paper": "#fffdf8",
+  "fonts": [
+    {
+      "family": "Newsreader",
+      "file": "@fontsource-variable/newsreader/files/newsreader-latin-wght-normal.woff2",
+      "weight": "200 800"
+    },
+    {
+      "family": "Newsreader",
+      "file": "@fontsource-variable/newsreader/files/newsreader-latin-ext-wght-normal.woff2",
+      "weight": "200 800",
+      "range": "ext"
+    },
+    {
+      "family": "Newsreader",
+      "file": "@fontsource-variable/newsreader/files/newsreader-latin-wght-italic.woff2",
+      "weight": "200 800",
+      "style": "italic"
+    },
+    {
+      "family": "Newsreader",
+      "file": "@fontsource-variable/newsreader/files/newsreader-latin-ext-wght-italic.woff2",
+      "weight": "200 800",
+      "style": "italic",
+      "range": "ext"
+    },
+    {
+      "family": "Mrs Saint Delafield",
+      "file": "@fontsource/mrs-saint-delafield/files/mrs-saint-delafield-latin-400-normal.woff2",
+      "weight": "400"
+    }
+  ]
+}

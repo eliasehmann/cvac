@@ -1,0 +1,12 @@
+{
+  "for": "Design",
+  "about": "Duotone portrait and ultra-thin type",
+  "header": "portrait",
+  "timeline": "years",
+  "photo": "square",
+  "style": "thin",
+  "show": {
+    "skills": "cloud",
+    "languages": "scale"
+  }
+}

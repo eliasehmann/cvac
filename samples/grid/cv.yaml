@@ -1,0 +1,54 @@
+# yaml-language-server: $schema=../../schema/cv.schema.json
+cvac: 1
+lang: en
+person:
+  name: Mira Lindqvist
+  headline: Product Designer
+  photo: photo.svg
+  address: Stockholm
+  email: mira@example.com
+  links:
+    - { label: mira.example.com, url: https://mira.example.com }
+  profiles: { dribbble: mira-example, linkedin: mira-example }
+sections:
+  - type: profile
+    text: Product designer who turns complicated workflows into calm, obvious tools. Ten years across fintech, health and public services.
+  - type: experience
+    items:
+      - title: Lead Product Designer
+        org: Kvitto
+        start: 2022-02
+        end: present
+        highlights:
+          - Redesigned expense reporting for 6,000 companies. Reports take four minutes instead of twenty.
+          - Built the design system and the team behind it, from one designer to five.
+      - title: Product Designer
+        org: Vårdkollen
+        start: 2018-05
+        end: 2022-01
+        highlights:
+          - Designed the booking flow for a health service with 900,000 patients.
+          - Ran weekly tests with patients and doctors, and made them part of every release.
+      - title: Designer
+        org: Studio Norrsken
+        start: 2015-09
+        end: 2018-04
+  - type: education
+    items:
+      - title: Master of Fine Arts, Interaction Design
+        org: Konstfack
+        start: 2013-09
+        end: 2015-06
+  - type: skills
+    items:
+      - { name: Product strategy }
+      - { name: Interaction design }
+      - { name: Prototyping }
+      - { name: User research }
+      - { name: Design systems }
+      - { name: Figma }
+  - type: languages
+    items:
+      - { name: Swedish, level: native }
+      - { name: English, level: C2 }
+      - { name: German, level: B1 }

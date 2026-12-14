@@ -1,0 +1,38 @@
+.photo {
+  border-radius: 50% !important;
+  box-shadow: 0 0 0 calc(2 * var(--u)) var(--paper);
+}
+.photo img {
+  clip-path: none !important;
+  border-radius: 50% !important;
+}
+.photo::before,
+.photo::after {
+  display: none !important;
+}
+.line {
+  fill: none;
+  stroke: color-mix(in oklch, var(--side) var(--n), oklch(from var(--side) calc(l + 0.12) c calc(h - 90)));
+  stroke-width: 0.22;
+  stroke-linejoin: round;
+}
+.line.major {
+  stroke-width: 0.5;
+}
+@media (min-width: 60rem), print {
+  .sheet {
+    --ah: 92;
+    --px: 160;
+    --py: 46;
+    --pd: 46;
+    --h1w: calc(110 * var(--u));
+  }
+  .head {
+    max-width: calc(116 * var(--u));
+    padding-top: calc(17 * var(--u)) !important;
+  }
+  .contact,
+  .social {
+    max-width: calc(64 * var(--u));
+  }
+}

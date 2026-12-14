@@ -1,0 +1,24 @@
+.photo,
+.contact {
+  display: none !important;
+}
+.side {
+  display: grid !important;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr));
+  gap: 3.5rem 3.5rem !important;
+  align-items: start;
+}
+.side .sec {
+  flex: none !important;
+}
+.side h2 {
+  text-transform: none !important;
+  font-family: ui-monospace, monospace !important;
+  font-size: 0.95rem !important;
+}
+.side h2::after {
+  height: 1px !important;
+}
+.sec:has(> .quote) h2 {
+  display: flex !important;
+}

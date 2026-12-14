@@ -1,0 +1,40 @@
+/* A circuit trace: a bus line with a 45 degree branch to each entry. */
+.main .entries {
+  --b: 1.9rem;
+  border-left: 1.5px solid color-mix(in srgb, var(--accent) 60%, var(--paper));
+  margin-left: 0.2rem;
+}
+.main .entry {
+  padding-left: var(--b);
+}
+.main .trace {
+  display: block;
+  position: absolute;
+  left: -1.5px;
+  top: -0.15rem;
+  width: var(--b);
+  height: 1.1rem;
+  overflow: visible;
+  fill: none;
+  stroke: color-mix(in srgb, var(--accent) 60%, var(--paper));
+  stroke-width: 1.5px;
+}
+.main .trace circle {
+  fill: var(--paper);
+  stroke: var(--accent);
+  stroke-width: 2px;
+}
+.main .now .trace circle {
+  fill: var(--accent);
+}
+.main .when {
+  font-size: 0.84em;
+  color: var(--muted);
+  display: flex;
+  gap: 0.2rem 0.9rem;
+  flex-wrap: wrap;
+}
+.main .dur {
+  display: inline;
+  color: var(--accent);
+}

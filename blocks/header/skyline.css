@@ -1,0 +1,82 @@
+.photo {
+  border-radius: 50% !important;
+  box-shadow:
+    0 0 0 calc(1.2 * var(--u)) rgb(255 255 255 / 0.22),
+    0 0 0 calc(4 * var(--u)) rgb(255 255 255 / 0.1),
+    0 0 0 calc(8 * var(--u)) rgb(255 255 255 / 0.06);
+}
+.photo img {
+  clip-path: none !important;
+  border-radius: 50% !important;
+}
+.photo::before,
+.photo::after {
+  display: none !important;
+}
+.sky-a {
+  stop-color: oklch(from var(--side) 0.22 calc(c * 0.55) calc(h - 95));
+}
+.sky-b {
+  stop-color: oklch(from var(--side) 0.46 calc(c * 0.85) calc(h - 45));
+}
+.sky-c {
+  stop-color: var(--side);
+}
+.sky-d {
+  stop-color: oklch(from var(--side) 0.88 calc(c * 0.55) calc(h + 35));
+}
+.far rect {
+  fill: oklch(from var(--side) 0.36 calc(c * 0.7) calc(h - 60) / 0.55);
+}
+.tower {
+  fill: oklch(from var(--side) 0.17 calc(c * 0.4) calc(h - 90));
+}
+.window {
+  fill: oklch(from var(--side) 0.9 calc(c * 0.5) calc(h + 45));
+}
+.art .label {
+  color: var(--fg);
+}
+h1,
+.headline {
+  color: #fff;
+}
+@media screen and (max-width: 59.99rem) {
+  h1,
+  .headline {
+    color: var(--strong);
+  }
+}
+@media (min-width: 60rem), print {
+  .sheet {
+    --ah: 116;
+    --px: 155;
+    --py: 35;
+    --pd: 44;
+    --h1w: calc(100 * var(--u));
+  }
+  .head {
+    position: static !important;
+    padding-top: calc(16 * var(--u)) !important;
+  }
+  h1,
+  .headline {
+    position: relative;
+    z-index: 2;
+  }
+  .contact,
+  .social {
+    position: absolute;
+    z-index: 2;
+    left: calc(14 * var(--u));
+    right: calc(14 * var(--u));
+    margin: 0;
+    gap: 0.4rem 1.8rem;
+  }
+  .contact {
+    top: calc(104 * var(--u));
+  }
+  .social {
+    top: calc(114 * var(--u));
+  }
+}

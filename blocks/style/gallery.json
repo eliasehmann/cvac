@@ -1,0 +1,24 @@
+{
+  "about": "Light display type, generous white space",
+  "color": "#1f6f5c",
+  "colors": ["#1f6f5c", "#c4532d", "#2b3f8c", "#8a3b6e"],
+  "paper": "#ffffff",
+  "fonts": [
+    {
+      "family": "Manrope",
+      "file": "@fontsource-variable/manrope/files/manrope-latin-wght-normal.woff2",
+      "weight": "200 800"
+    },
+    {
+      "family": "Manrope",
+      "file": "@fontsource-variable/manrope/files/manrope-latin-ext-wght-normal.woff2",
+      "weight": "200 800",
+      "range": "ext"
+    },
+    {
+      "family": "Mrs Saint Delafield",
+      "file": "@fontsource/mrs-saint-delafield/files/mrs-saint-delafield-latin-400-normal.woff2",
+      "weight": "400"
+    }
+  ]
+}

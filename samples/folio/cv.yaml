@@ -1,0 +1,59 @@
+# yaml-language-server: $schema=../../schema/cv.schema.json
+cvac: 1
+lang: en
+person:
+  name: Ines Duarte
+  headline: Legal Counsel, Technology and Privacy
+  photo: photo.svg
+  address: Lisbon
+  email: ines@example.com
+  phone: +351 21 000 0042
+  links:
+    - { label: ines.example.com, url: https://ines.example.com }
+  profiles: { linkedin: ines-example }
+sections:
+  - type: profile
+    text: Lawyer for software companies. I write contracts and privacy policies that engineers can read, and I make sure they hold up.
+  - type: experience
+    items:
+      - title: Senior Legal Counsel
+        org: Marés Software
+        start: 2020-03
+        end: present
+        highlights:
+          - Led the privacy program for a product used in 30 countries, with no fines and no lost audits.
+          - Cut the time to sign a customer contract from six weeks to nine days with clear standard terms.
+      - title: Associate
+        org: Almeida & Rocha
+        start: 2015-09
+        end: 2020-02
+        highlights:
+          - Advised technology clients on licensing, data protection and investment rounds.
+          - Wrote the firm's guide to open-source licenses, now used in its training.
+  - type: education
+    items:
+      - title: Master of Laws, Technology Law
+        org: University of Edinburgh
+        start: 2014-09
+        end: 2015-08
+      - title: Law Degree
+        org: University of Lisbon
+        start: 2009-09
+        end: 2014-07
+  - type: certificates
+    items:
+      - title: Certified Information Privacy Professional, Europe
+        org: IAPP
+        date: 2019
+  - type: skills
+    items:
+      - { name: Data protection }
+      - { name: Software licensing }
+      - { name: Contract drafting }
+      - { name: Negotiation }
+      - { name: Open source }
+  - type: languages
+    items:
+      - { name: Portuguese, level: native }
+      - { name: English, level: C2 }
+      - { name: French, level: C1 }

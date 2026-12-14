@@ -1,0 +1,62 @@
+# yaml-language-server: $schema=../../schema/cv.schema.json
+cvac: 1
+lang: en
+person:
+  name: Amara Osei
+  headline: Art Direction and Brand Design
+  photo: photo.svg
+  address: Berlin
+  email: amara@example.com
+  phone: +49 30 23125 042
+  links:
+    - { label: amara.example.com, url: https://amara.example.com }
+  profiles: { behance: amara-example, instagram: amara.example, linkedin: amara-example }
+sections:
+  - type: quote
+    text: Amara finds the one idea that makes everything else unnecessary.
+    by: Jule Marten, Managing Director, Studio Halbton
+  - type: experience
+    items:
+      - title: Art Director
+        org: Studio Halbton
+        start: 2021-02
+        end: present
+        highlights:
+          - Created the brand for the Kreuzberg cinema, from the logo to the neon sign.
+          - Led a team of four designers, with two nominations for the 2024 Young Talent Award.
+      - title: Brand Designer
+        org: Morgenrot
+        start: 2017-06
+        end: 2021-01
+        highlights:
+          - Designed the identity of nine food brands, with packaging in 1,400 stores.
+          - Drew the typeface Morgen Sans in six weights.
+      - title: Junior Designer
+        org: Plakat und Partner
+        start: 2015-09
+        end: 2017-05
+  - type: education
+    items:
+      - title: Bachelor of Arts, Visual Communication
+        org: Berlin University of the Arts
+        start: 2011-10
+        end: 2015-07
+  - type: skills
+    items:
+      - { name: Figma, level: 10 }
+      - { name: Illustrator, level: 10 }
+      - { name: InDesign, level: 9 }
+      - { name: Typography, level: 9 }
+      - { name: After Effects, level: 7 }
+      - { name: Cinema 4D, level: 5 }
+  - type: languages
+    items:
+      - { name: German, level: native }
+      - { name: English, level: C2 }
+      - { name: French, level: B1 }
+  - type: interests
+    items:
+      - { name: Screen printing, icon: layers }
+      - { name: Film photos, icon: aperture }
+      - { name: Dance, icon: music }
+      - { name: Ceramics, icon: amphora }
