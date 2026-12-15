@@ -129,7 +129,7 @@ export async function serve(dir: string, { port, host, offline = false, poll = f
     if (url === '/') return send(res, types.html, live(await page(dir, loadProject(dir))));
     if (url === '/cv.pdf') return send(res, types.pdf, await pdf(dir, loadProject(dir)));
     if (url === '/gallery') return redirect(res, '/gallery/');
-    if (url === '/gallery/') return send(res, types.html, galleryHtml(listThemes(), true));
+    if (url === '/gallery/') return send(res, types.html, galleryHtml(listThemes(), 'live'));
     if (url === '/gallery/elements.html') {
       const at = sampleDir('elements');
       return send(res, types.html, live(await page(at, loadProject(at))));

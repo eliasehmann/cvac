@@ -28,6 +28,7 @@ const help = `cvac ${version}: CV as Code
   --theme <name>       use another design instead of the one in design.yaml:
                        ${themes.join(', ')}
   --out <dir>          write somewhere else
+  --samples            gallery: only the sample people, not your CV
   --offline            don't ask GitHub, use what earlier runs loaded
   --port <number>      port for cvac dev (4321)
   --open               open cvac dev in the browser
@@ -73,6 +74,7 @@ function openBrowser(url: string): void {
 interface Options {
   theme: Design['theme'] | undefined;
   out: string;
+  samples: boolean;
   port: number;
   host: boolean;
   open: boolean;
@@ -179,17 +181,15 @@ const commands: Record<string, Command> = {
     const out = join(o.out, 'gallery');
     for (const t of listThemes())
       for (const color of t.colors)
-        for (const [who, at] of [
-          ['sample', sampleDir(t.name)],
-          ['mine', dir],
-        ] as const) {
+        for (const who of o.samples ? (['sample'] as const) : (['sample', 'mine'] as const)) {
+          const at = who === 'sample' ? sampleDir(t.name) : dir;
           const p = inDesign(at, t.name, color);
           await prepare(p, o);
           save(join(out, `preview/${who}/${t.name}-${color.slice(1)}.html`), sealed(buildPage(at, p, { target: 'web' })));
         }
     const at = sampleDir('elements');
     save(join(out, 'elements.html'), sealed(buildPage(at, loadProject(at), { target: 'web' })));
-    save(join(out, 'index.html'), galleryHtml(listThemes(), false));
+    save(join(out, 'index.html'), galleryHtml(listThemes(), o.samples ? 'samples' : 'files'));
     console.log(join(out, 'index.html'));
   },
 };
@@ -203,6 +203,7 @@ async function main(): Promise<void> {
       from: { type: 'string' },
       host: { type: 'boolean', default: false },
       open: { type: 'boolean', default: false },
+      samples: { type: 'boolean', default: false },
       offline: { type: 'boolean', default: false },
       poll: { type: 'boolean', default: process.env['CVAC_POLL'] === '1' },
       port: { type: 'string', default: '4321' },
@@ -234,6 +235,7 @@ async function main(): Promise<void> {
     port,
     host: values.host,
     open: values.open,
+    samples: values.samples,
     offline: values.offline,
     poll: values.poll,
     from: values.from && resolve(values.from),

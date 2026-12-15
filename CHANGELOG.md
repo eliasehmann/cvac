@@ -4,6 +4,10 @@ What changes for people who use cvac. Versions follow [semantic versioning](http
 
 ## Unreleased
 
+- `cvac gallery --samples` leaves out your own CV, for a public page of the designs.
+- The browser's back button closes an opened design in the gallery, and every design has an address to link to.
+- Cards in the gallery line up when their descriptions differ in length.
+
 ## 0.1.0
 
 The first release.

@@ -46,6 +46,13 @@ needs(
     expect(run('check', join(tmp, 'empty')).stderr).toContain('"cvac init" creates one');
     expect(run('build', '--from', 'x.json').stderr).toContain('--from only works with init');
   });
+  test('gallery --samples leaves out the CV', () => {
+    const out = join(tmp, 'samples');
+    expect(run('gallery', 'example', '--samples', '--offline', '--out', out).status).toBe(0);
+    expect(existsSync(join(out, 'gallery/preview/sample/slate-33475b.html'))).toBe(true);
+    expect(existsSync(join(out, 'gallery/preview/mine'))).toBe(false);
+    expect(readFileSync(join(out, 'gallery/index.html'), 'utf8')).not.toContain('Your CV<');
+  });
   test('--theme replaces the whole design, as in the gallery', () => {
     const dir = join(tmp, 'mine');
     const html = () => readFileSync(join(dir, 'out/site/index.html'), 'utf8');
